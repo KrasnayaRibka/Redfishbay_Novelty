@@ -1,0 +1,68 @@
+{% extends "texts/root.html" %}
+{% load static %}
+{% load i18n %}
+{% block content %}
+    <div class="m-3 global-container author-global-container d-flex justify-content-center">
+        <div class="inner-global-container-text">
+            <H2 class="nav-headers mb-4">
+                <div class="mb-2"><a href="/root">{{ TEXTS_CONFIG.structure_name }}</a></div>
+                <div>
+                    <a href="/root/author/{{ builder.c_author.alias }}/">{% trans TEXTS_CONFIG.str_author_definition %} {{ builder.c_author.order |safe }}
+                        &ndash; {{ builder.c_author.full_name |safe }}</a></div>
+                {% if builder.c_part.text.author %}
+                    <div>
+                        <a href="/root/list/{{ builder.c_author.alias }}/{{ builder.c_part.text.alias }}">{{ builder.c_part.text.title }}</a>
+                    </div>
+                {% endif %}
+            </H2>
+            {% if builder.c_part.text.role != 1 %}
+                <div class="d-flex justify-content-between mb-3">
+                    <div class="list-image">
+                        {% if builder.c_part.image %}
+                            <image-viewer :image="{{ builder.c_part.image.img_to_json | safe }}"></image-viewer>
+                        {% elif builder.c_part.text.image %}
+                            <image-viewer :image="{{ builder.c_part.text.image.img_to_json | safe }}"></image-viewer>
+                        {% endif %}
+                    </div>
+                    <div class="list-image">
+                        {% if builder.c_author.image %}
+                            <image-viewer :image="{{ builder.c_author.image.img_to_json | safe }}"></image-viewer>
+                        {% endif %}
+                    </div>
+                </div>
+            {% endif %}
+            <text-part-edit-interface v-bind:mod="2" v-bind:struct="1" v-bind:user="user"
+                                      v-bind:text="{{ builder.c_part.text.min_data }}"
+                                      v-bind:part="{{ builder.c_part.min_data }}"></text-part-edit-interface>
+            <h1 class="structure-header mt-4">{{ builder.c_part.title | safe }}</h1>
+            {% if builder.c_part.text.role == 1 %}
+                <img src="/media/{{ builder.c_part.image.image }}" class="img-fluid mb-3" alt="...">
+            {% endif %}
+            {% if builder.c_part.subtitle %}
+                <h3 class="mb-2 mt-2">{{ builder.c_part.subtitle }}</h3>
+            {% endif %}
+            {% if builder.c_part.name %}
+                <div class="lead mb-2 mt-2">{{ builder.c_part.name }}</div>
+            {% endif %}
+            {% if builder.c_part.video %}
+                <div class="video-cont mb-2 mt-2">{{ builder.c_part.video  | safe }}</div>
+            {% endif %}
+            {% if builder.c_part.content %}
+                <article class="mb-4 mt-4">{{ builder.c_part.clear_content | safe }}</article>
+            {% endif %}
+        </div>
+    </div>
+{% endblock %}
+{% block page_data_js_vars %}
+    <script type="text/javascript">
+        redFish.pageData.authorData = {{ builder.c_author.to_json | safe }};
+        redFish.pageData.textData = {{ builder.c_part.text.to_json | safe }};
+        redFish.pageData.textPartData =
+        {{ builder.c_part.to_json | safe }};
+        {% if builder.c_part.image %}
+            redFish.pageData.textPartData.image_link = "/media/{{ builder.c_part.image.image }}";
+        {% else %}
+            redFish.pageData.textPartData.image_link = '';
+        {% endif %}
+    </script>
+{% endblock %}

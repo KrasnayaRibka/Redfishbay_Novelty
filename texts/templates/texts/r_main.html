@@ -1,0 +1,161 @@
+{% extends "texts/root.html" %}
+{% load static %}
+{% load i18n %}
+{% block content %}
+    <div class="global-container main-global-container d-flex justify-content-center">
+        <div class="inner-global-container">
+            <div class="top-container d-none d-sm-block">
+                <div class="logo-prize-cont pt-2">
+                    <img class="logo-prize" src="{% static 'img/logo_prize.svg' %}"/>
+                </div>
+                <div class="root-part declaration pl-4">
+                    <H1 class="root-page-header page-header m-0 mt-4 mb-2">
+                        {{ TEXTS_CONFIG.structure_name }}
+                    </H1>
+                    <text-part-edit-interface v-bind:mod="2" v-bind:user="user"
+                                              v-bind:text="{{ builder.root_text.min_data }}"
+                                              v-bind:part="{{ builder.root_text_part.min_data }}"></text-part-edit-interface>
+                    <article class="declaration small pr-3">{{ builder.root_text_part.content | safe }}
+                    </article>
+                </div>
+            </div>
+            <div class="top-mobile-container d-block d-sm-none">
+                <div class="pl-4">
+                    <H1 class="root-page-header page-header m-0 mt-4 mb-2">
+                        {{ TEXTS_CONFIG.structure_name }}
+                    </H1>
+                    <text-part-edit-interface v-bind:mod="2" v-bind:user="user"
+                                              v-bind:text="{{ builder.root_text.min_data }}"
+                                              v-bind:part="{{ builder.root_text_part.min_data }}"></text-part-edit-interface>
+                </div>
+                <div class="logo-prize-cont-mobile p-4">
+                    <img class="logo-prize" src="{% static 'img/logo_prize.svg' %}"/>
+                </div>
+                <div class="root-part declaration-mobile pl-4">
+                    <article class="declaration small pr-3">{{ builder.root_text_part.content | safe }}
+                    </article>
+                </div>
+            </div>
+            <div class="middle-container w-100 justify-content-between">
+                {% if builder.last_author %}
+                    <div class="last-author-cont d-flex flex-wrap w-100 justify-content-center pb-4">
+                        <div class="fon-order d-none d-sm-block text-center w-100">
+                            {{ builder.last_author.order }}
+                        </div>
+                        <div class="last-author-body d-flex flex-no-wrap align-items-center">
+                            <h3 class="structure-header str-current-author-data-cont m-4">
+                                <a href="/root/author/{{ builder.last_author.alias }}">
+                                    {{ builder.last_author.first_name |safe }}<br/>
+                                    {{ builder.last_author.last_name |safe }}<br/>
+                                    {% trans TEXTS_CONFIG.str_author_definition %} {{ builder.last_author.order }}</a>
+                            </h3>
+                            <div class="str-current-author-image-container m-1">
+                                <a href="/root/author/{{ builder.last_author.alias }}">
+                                    <img src="/media/{{ builder.last_author.image.image }}" alt=""
+                                         class="img-thumbnail str-author-image"/>
+                                </a>
+                            </div>
+                            <a class="author-btn-arrow d-block" href="/root/author/{{ builder.last_author.alias }}"><img
+                                    src="{% static 'img/arrow_in_circle.svg' %}" alt=""></a>
+                        </div>
+                    </div>
+                {% endif %}
+                <div class="authors-list-cont d-flex flex-wrap w-100 justify-content-center p-4">
+                    <author-edit-interface v-bind:type="1" v-bind:mod="1" v-bind:user="user"></author-edit-interface>
+                    {% if builder.author_list_count > 1 %}
+                        <div class="str-authors-list d-flex flex-wrap w-100">
+                            {% for author in builder.authors_list %}
+                                {% if author.id != builder.last_author.id %}
+                                    <div class="author-in-list-cont d-flex flex-no-wrap justify-content-between align-items-center">
+                                        <h5 class="structure-header str-current-author-data-cont">
+                                            <a href="/root/author/{{ author.alias }}">
+                                                {{ author.first_name |safe }}<br/>
+                                                {{ author.last_name |safe }}<br/>
+                                                {% trans TEXTS_CONFIG.str_author_definition %} {{ author.order }}
+                                            </a>
+                                        </h5>
+                                        <div class="str-current-author-image-container">
+                                            <a href="/root/author/{{ author.alias }}">
+                                                <img src="/media/{{ author.image.image }}" alt=""
+                                                     class="img-thumbnail str-author-image"/>
+                                            </a>
+                                        </div>
+                                        <a class="author-btn-arrow d-block"
+                                           href="/root/author/{{ author.alias }}"><img
+                                                src="{% static 'img/arrow_in_circle_sm.svg' %}" alt=""></a>
+                                    </div>
+                                {% endif %}
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+            <div class="bottom-container d-flex flex-wrap w-100 pt-4">
+                {% if builder.random_video %}
+                    <div class="w-50 p-4 random-element">
+                        <h3 class="pt-4">
+                            {{ builder.random_video.title | safe }}
+                        </h3>
+                        <div class="random-video small">
+                            {% if builder.random_video.subtitle %}
+                                <h4>{{ builder.random_video.subtitle }}</h4>
+                            {% endif %}
+                            {% if builder.random_video.name %}
+                                <div class="lead pb-2">{{ builder.random_video.name }}</div>
+                            {% endif %}
+                            {% if builder.random_video.video %}
+                                <div class="list-video-cont pb-2">{{ builder.random_video.video | safe }}</div>
+                            {% endif %}
+                            {% if builder.random_video.content %}
+                                {{ builder.random_video.cut_content | safe }}...
+                            {% endif %}
+                        </div>
+                    </div>
+                {% endif %}
+                {% if builder.random_poem %}
+                    <div class="random-element w-50 p-4">
+                        <h3 class="pt-4">
+                            <a href="/root/material/{{ builder.last_author.alias }}/{{ builder.random_poem.id }}/">
+                                {{ builder.random_poem.title | safe }}
+                            </a>
+                        </h3>
+                        <div class="random-poem small">
+                            <a href="/root/material/{{ builder.last_author.alias }}/{{ builder.random_poem.id }}/">
+                                {% if builder.random_poem.subtitle %}
+                                    <h4>{{ builder.random_poem.subtitle }}</h4>
+                                {% endif %}
+                                {% if builder.random_poem.name %}
+                                    <div class="lead pb-2">{{ builder.random_poem.name }}</div>
+                                {% endif %}
+                                {% if builder.random_poem.video %}
+                                    <div class="list-video-cont pb-2">{{ builder.random_poem.video | safe }}</div>
+                                {% endif %}
+                                {% if builder.random_poem.content %}
+                                    {{ builder.random_poem.cut_content | safe }}...
+                                {% endif %}
+                            </a>
+                        </div> &nbsp;
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+{% endblock %}
+{% block page_data_js_vars %}
+    <script type="text/javascript">
+        redFish.pageData.textData =
+        {{ builder.root_text.to_json | safe }};
+        redFish.pageData.textPartData =
+        {{ builder.root_text_part.to_json | safe }};
+        {% if builder.root_text_part.image %}
+            redFish.pageData.textPartData.image_link = "/media/{{ builder.root_text_part.image.image }}";
+        {% else %}
+            redFish.pageData.textPartData.image_link = '';
+        {% endif %}
+        {% if builder.root_text.image %}
+            redFish.pageData.textData.image_link = "/media/{{ builder.root_text.image.image }}";
+        {% else %}
+            redFish.pageData.textData.image_link = '';
+        {% endif %}
+    </script>
+{% endblock %}

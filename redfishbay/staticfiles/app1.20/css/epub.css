@@ -1,0 +1,66 @@
+body {
+    font-family: Cambria, Liberation Serif, Bitstream Vera Serif, Georgia, Times, Times New Roman, serif;
+}
+
+h2 {
+    text-align: left;
+    text-transform: uppercase;
+    font-weight: 200;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 200;
+}
+
+ol {
+    list-style-type: none;
+}
+
+ol > li:first-child {
+    margin-top: 0.3em;
+}
+
+nav[epub|type~='toc'] > ol > li > ol {
+    list-style-type: square;
+}
+
+nav[epub|type~='toc'] > ol > li > ol > li {
+    margin-top: 0.3em;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1em auto;
+}
+
+.subtitle {
+    text-align: center;
+    font-style: italic;
+    margin: 0.5em 0;
+}
+
+.name {
+    text-align: right;
+    margin: 0.5em 0;
+}
+[epub|type~="footnote"] {
+    font-size: 0.9em;
+    margin: 1em 0;
+    padding-left: 1em;
+    border-left: 2px solid #ccc;
+}
+
+a[epub|type~="noteref"] {
+    font-size: 0.75em;
+    vertical-align: super;
+    line-height: 0;
+    text-decoration: none;
+}
+
+section[epub|type~="footnotes"] {
+    margin-top: 2em;
+    border-top: 1px solid #ccc;
+    padding-top: 1em;
+}

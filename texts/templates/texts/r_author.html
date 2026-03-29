@@ -1,0 +1,141 @@
+{% extends "texts/root.html" %}
+{% load static %}
+{% load i18n %}
+{% block content %}
+    <div class="global-container author-global-container d-flex justify-content-center">
+        <div class="inner-global-container-author p-4">
+            <h2 class="mb-0"><a href="/root">{{ TEXTS_CONFIG.structure_name }}</a></h2>
+            <div class="d-flex top-container w-100 justify-content-between flex-wrap flex-md-nowrap mb-4">
+                <div class="about-author-cont flex-lg-grow-1 order-1 order-md-0 flex-md-grow-0 mt-4">
+                    <h1 class="structure-header str-current-author-data-cont">
+                        {{ builder.c_author.first_name |safe }}
+                        {{ builder.c_author.last_name |safe }}
+                        <div class="mt-2">{{ TEXTS_CONFIG.str_author_definition }} {{ builder.c_author.order }}</div>
+                    </h1>
+                    <author-edit-interface v-bind:mod="2" v-bind:type="1" v-bind:user="user"
+                                           v-bind:author="{{ builder.c_author.min_data }}"></author-edit-interface>
+                    <article class="author-about mt-4 mr-4">
+                        {{ builder.c_author.about |safe }}
+                    </article>
+                </div>
+                <div class="root-part author-image d-flex flex-column">
+                    <div class="d-flex w-100 order-1 order-md-0 justify-content-md-end justify-content-start">
+                        <div class="str-current-author-image-container order-1 order-md-0">
+                            {% if builder.c_author.image %}
+                                <image-viewer image_class="extendable"
+                                              :image="{{ builder.c_author.image.img_to_json | safe }}"></image-viewer>
+                            {% endif %}
+                        </div>
+                    </div>
+                    <div class="order-0 order-md-1 mt-4 mb-4">
+                        <div class="text-link-cont link-cont mb-2">
+                            <strong><a href="/root">{% trans "To the main page" %}</a></strong>
+                        </div>
+                        <div class="interface-cont d-flex w-100 justify-content-end">
+                            <text-part-edit-interface v-bind:mod="1" v-bind:user="user"
+                                                      v-bind:text="{{ builder.c_author.root_text.min_data }}"
+                                                      v-bind:part="{}"></text-part-edit-interface>
+                        </div>
+                        {% for part in builder.c_author.root_text.text_parts_list %}
+                            <div class="part-link-cont link-cont mb-2"><strong><a
+                                    href="/root/material/{{ builder.c_author.alias }}/{{ part.id }}/">{{ part.title }}</a></strong>
+                            </div>
+                        {% endfor %}
+                        <div class="interface-cont d-flex w-100 justify-content-end">
+                            <text-edit-interface v-bind:mod="1" v-bind:type="2" v-bind:user="user" v-bind:text="{}"
+                                                 v-bind:author="{{ builder.c_author.min_data }}"></text-edit-interface>
+                        </div>
+                        {% for text in builder.c_author.texts_list %}
+                            <div class="text-link-cont link-cont mb-2"><strong><a
+                                    href="/root/list/{{ builder.c_author.alias }}/{{ text.alias }}/">{{ text.title }}</a></strong>
+                            </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+            {% if builder.stared_video %}
+                <div class="stared-video-cont d-flex flex-wrap justify-content-between">
+                    {% for part in  builder.c_author.stared_video %}
+                        <div class="statement-cont p-3 mb-3 w-50">
+                            <h3 class="material-in-list-header mb-3"><a
+                                    href="/root/material/{{ builder.c_author.alias }}/{{ part.id }}/">{{ part.title | safe }}</a>
+                            </h3>
+                            <div class="d-flex material-in-list-body flex-md-nowrap flex-wrap">
+                                {% if part.image %}
+                                    <div class="material-in-list-img list-thumb pr-3">
+                                        <img src="/media/{{ part.image.image }}" alt=""
+                                             class="img-thumbnail structure-img-thumb"/>
+                                    </div>
+                                {% endif %}
+                                <div class="material-in-list-text">
+                                    <a href="/root/material/{{ builder.c_author.alias }}/{{ part.id }}/">
+                                        {% if part.subtitle %}
+                                            <h4>{{ part.subtitle }}</h4>
+                                        {% endif %}
+                                        {% if part.name %}
+                                            <div class="lead pb-2">{{ part.name }}</div>
+                                        {% endif %}
+                                        {% if part.video %}
+                                            {{ part.video | safe }}
+                                        {% endif %}
+                                        {% if part.content %}
+                                            {{ part.cut_content | safe }}...
+                                        {% endif %}
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+            {% if builder.c_author.statements %}
+                <div class="statements-cont d-flex flex-wrap justify-content-between">
+                    {% for part in  builder.c_author.statements %}
+                        <div class="statement-cont p-4 mb-3 w-50">
+                            <h3 class="material-in-list-header mb-3"><a
+                                    href="/root/material/{{ builder.c_author.alias }}/{{ part.id }}/">{{ part.title | safe }}</a>
+                            </h3>
+                            <div class="d-flex material-in-list-body flex-md-nowrap flex-wrap">
+                                {% if part.image %}
+                                    <div class="material-in-list-img list-thumb pr-3">
+                                        <img src="/media/{{ part.image.image }}" alt=""
+                                             class="img-thumbnail structure-img-thumb"/>
+                                    </div>
+                                {% endif %}
+                                <div class="material-in-list-text">
+                                    <a href="/root/material/{{ builder.c_author.alias }}/{{ part.id }}/">
+                                        {% if part.subtitle %}
+                                            <h4>{{ part.subtitle }}</h4>
+                                        {% endif %}
+                                        {% if part.name %}
+                                            <div class="lead pb-2">{{ part.name }}</div>
+                                        {% endif %}
+                                        {% if part.video %}
+                                            <div class="list-video-cont pb-2">{{ part.video | safe }}</div>
+                                        {% endif %}
+                                        {% if part.content %}
+                                            {{ part.cut_content | safe }}
+                                        {% endif %}
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        </div>
+    </div>
+{% endblock %}
+{% block page_data_js_vars %}
+    <script type="text/javascript">
+        redFish.pageData.authorData = {{ builder.c_author.to_json | safe }};
+        redFish.pageData.textData = {{ builder.c_author_text.to_json | safe }};
+        redFish.pageData.authorsList =
+        {{ builder.author_list_min_json_data | safe }};
+        {% if builder.c_author.image %}
+            redFish.pageData.authorData.image_link = "/media/{{ builder.c_author.image.image }}";
+        {% else %}
+            redFish.pageData.authorData.image_link = '';
+        {% endif %}
+    </script>
+{% endblock %}

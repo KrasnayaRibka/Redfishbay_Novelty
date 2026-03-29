@@ -1,0 +1,34 @@
+{% extends "texts/texts.html" %}
+{% load static %}
+{% load i18n %}
+{% block metatags %}
+        <meta name="description" content="{{ TEXTS_CONFIG.base_description }}">
+        <meta name="keywords" content="{{ TEXTS_CONFIG.base_keywords }}">
+        <title>{% trans TEXTS_CONFIG.base_title %}</title>
+        <meta property="og:title" content="{% trans TEXTS_CONFIG.base_title %}">
+        <meta property="og:description" content="{{ TEXTS_CONFIG.base_description }}">
+        <meta property="og:keywords" content="{{ TEXTS_CONFIG.base_keywords }}">
+        <meta property="og:url" content="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+        {% if main_text and main_text.image_object %}
+        <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}/media/{{ main_text.image_object.image}}">
+        {% endif %}
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="{% trans TEXTS_CONFIG.site_name_new %}">
+        <meta property="og:locale" content="en_US">
+{% endblock %}
+{% block navbar %}
+{% endblock %}
+{% block content_container %}
+<div class="content new-main-content">
+{% block content %}
+    <H1 class="new-main-page-header page-header">
+        {{ TEXTS_CONFIG.site_name_new }}
+    </H1>
+    
+{% endblock %}
+</div>
+{% endblock %}
+{% block footer %}
+{% endblock %}
+{% block page_data_js_vars %}
+{% endblock %}

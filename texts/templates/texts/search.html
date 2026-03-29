@@ -1,0 +1,36 @@
+{% extends "texts/main.html" %}
+{% load static %}
+{% load i18n %}
+{% block content %}
+    <H1 class="search-page-header page-header m-0 m-md-3">
+        {% trans "Search result for:" %} {{ search_phrase | safe }}
+    </H1>
+    <div class="stared-cont widget-list-cont w-100">
+        <div class="found-items-list d-flex flex-wrap m-0 m-md-3">
+            {% for widget in search_result %}
+                <a href="{{ widget.link | safe }}">
+                    <div class="text-widget d-flex flex-wrap mb-4">
+                        {% if widget.image != '' %}
+                            <div class="img-cont mb-2">
+                                <img src="/media/{{ widget.image }}" alt=""
+                                     class="card-img-top text_image text_image_in_list"/>
+                            </div>
+                        {% endif %}
+                        <div class="widget-texts-cont pl-2">
+                            <div class="widget-title">
+                                <h3>{{ widget.title | safe }}</h3>
+                                {% if widget.part_title %}
+                                <h4>{{ widget.part_title | safe }}</h4>
+                                {% endif %}
+                            </div>
+                            <small>{{ widget.preview_text | safe }}...</small>
+                        </div>
+                    </div>
+                </a>
+            {% endfor %}
+        </div>
+    </div>
+{% endblock %}
+{% block page_data_js_vars %}
+
+{% endblock %}

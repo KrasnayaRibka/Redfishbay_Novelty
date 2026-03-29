@@ -1,0 +1,95 @@
+{% extends "texts/text.html" %}
+{% load static %}
+{% load i18n %}
+{% block contents_list %}
+    <H4 class="contents-header">{% trans "Book contents" %}</H4>
+    <ul class="book-content-list list-group">
+        {% for te in book.texts_list %}
+            <li class="list-group-item">
+                {% if te.id == text.id %}
+                    <H4 class="contents-header">{{ te.title | safe }}</H4>
+                    <ul class="book-content-list list-group ">
+                        {% for part in text.text_parts_list %}
+                            <a class="list-group-item list-group-item-action {% if forloop.counter == partNumber %}active{% endif %}"
+                               href="/book/{{ book.alias }}/{{ text.alias }}/{{ forloop.counter }}">{{ part.title|safe }}</a>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <a class="lead" data-alias="{{ te.alias }}"
+                       href="/book/{{ book.alias }}/{{ te.alias }}/1">
+                        {{ te.title | safe }}
+                        {% if book.authors_count > 1 %}
+                            &nbsp;|&nbsp;{{ te.author.first_name }} {{ te.author.last_name }}
+                        {% endif %}
+                    </a>
+                {% endif %}
+            </li>
+        {% endfor %}
+    </ul>
+{% endblock %}
+{% block book_info %}
+    <div class="book-info-block">
+        <small>{% trans "From the book:" %}</small>&nbsp;
+        <a href="/book/{{ book.alias }}/">{{ book.title }}</a>
+    </div>&nbsp;
+    <div class="author-info-block">
+        <small>{% trans "Author:" %}</small>&nbsp;
+        <a href="/author/{{ text.author.alias }}">{{ text.author.full_name }}</a>
+    </div>&nbsp;
+{% endblock %}
+{% block text_nav_buttons %}
+    <a title="{% trans "Previous text in the book" %}" href="{{ navLinks.pText }}"
+       class="btn btn-secondary prev-part-btn {% if navLinks.pText == '' %}disabled{% endif %}">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+             class="bi bi-skip-backward-fill" viewBox="0 0 16 16">
+            <path d="M.5 3.5A.5.5 0 0 0 0 4v8a.5.5 0 0 0 1 0V8.753l6.267 3.636c.54.313 1.233-.066 1.233-.697v-2.94l6.267 3.636c.54.314 1.233-.065 1.233-.696V4.308c0-.63-.693-1.01-1.233-.696L8.5 7.248v-2.94c0-.63-.692-1.01-1.233-.696L1 7.248V4a.5.5 0 0 0-.5-.5z"/>
+        </svg>
+    </a>
+    <a title="{% trans "Previous text part" %}" href="{{ navLinks.pPart }}"
+       class="btn btn-secondary prev-text-btn {% if navLinks.pPart == '' %}disabled{% endif %}">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+             class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+            <path d="M3.86 8.753l5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+        </svg>
+    </a>
+    <a title="{% trans 'Text author page' %}" href="/author/{{ text.author.alias }}"
+       class="btn btn-secondary text-author-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+             class="bi bi-person-fill"
+             viewBox="0 0 16 16">
+            <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
+        </svg>
+    </a>
+    <a title="{% trans "To books contents:" %}" href="/book/{{ book.alias }}" class="btn btn-secondary text-book-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+             class="bi bi-book-fill" viewBox="0 0 16 16">
+            <path d="M8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+        </svg>
+    </a>
+    <a title="{% trans "Next text part" %}" href="{{ navLinks.nPart }}"
+       class="btn btn-secondary next-text-btn {% if navLinks.nPart == '' %}disabled{% endif %}">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+             class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+            <path d="M12.14 8.753l-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"/>
+        </svg>
+    </a>
+    <a title="{% trans "Next text in the book" %}" href="{{ navLinks.nText }}"
+       class="btn btn-secondary next-part-btn {% if navLinks.nText == '' %}disabled{% endif %}">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+             class="bi bi-skip-forward-fill" viewBox="0 0 16 16">
+            <path d="M15.5 3.5a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-1 0V8.753l-6.267 3.636c-.54.313-1.233-.066-1.233-.697v-2.94l-6.267 3.636C.693 12.703 0 12.324 0 11.693V4.308c0-.63.693-1.01 1.233-.696L7.5 7.248v-2.94c0-.63.693-1.01 1.233-.696L15 7.248V4a.5.5 0 0 1 .5-.5z"/>
+        </svg>
+    </a>
+    {% if part.stared == 1 %}
+        &nbsp;<span title="{% trans "Stared text" %}">
+                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-star-fill" viewBox="0 0 16 16">
+                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                    </svg>
+                </span>
+    {% endif %}
+{% endblock %}
+{% block download_buttons %}
+    &nbsp;<download-interface type="Book" v-bind:user="user"
+                        v-bind:entity="{{ book.min_data }}"></download-interface>
+{% endblock %}

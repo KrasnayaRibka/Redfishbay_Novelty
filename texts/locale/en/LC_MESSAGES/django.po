@@ -1,0 +1,478 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-17 18:08+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\texts\actions.py:25 .\texts\actions.py:39 .\texts\actions.py:53
+msgid "Access to this action is disable for this user!"
+msgstr ""
+
+#: .\texts\actions.py:155
+msgid "You have been login successfully!"
+msgstr ""
+
+#: .\texts\actions.py:157
+msgid "Login or password does not true!"
+msgstr ""
+
+#: .\texts\actions.py:166
+msgid "You have been logout successfully!"
+msgstr ""
+
+#: .\texts\actions.py:187
+msgid "Text was updated correctly"
+msgstr ""
+
+#: .\texts\actions.py:191 .\texts\actions.py:233
+msgid "Text was not updated correctly!!!"
+msgstr ""
+
+#: .\texts\actions.py:204 .\texts\actions.py:280
+msgid "Text was deleted correctly"
+msgstr ""
+
+#: .\texts\actions.py:208 .\texts\actions.py:284
+msgid "Text was not deleted correctly!!!"
+msgstr ""
+
+#: .\texts\actions.py:237
+msgid "Text id undefined!!!"
+msgstr ""
+
+#: .\texts\actions.py:241
+msgid "Text was synchronised correctly"
+msgstr ""
+
+#: .\texts\actions.py:262
+msgid "Text part was updated correctly"
+msgstr ""
+
+#: .\texts\actions.py:266
+msgid "Text part was not updated correctly!!!"
+msgstr ""
+
+#: .\texts\actions.py:303
+msgid "Author was updated correctly"
+msgstr ""
+
+#: .\texts\actions.py:307
+msgid "Author was not updated correctly!!!"
+msgstr ""
+
+#: .\texts\actions.py:320
+msgid "Author was deleted correctly"
+msgstr ""
+
+#: .\texts\actions.py:324
+msgid "Author was not deleted correctly!!!"
+msgstr ""
+
+#: .\texts\actions.py:342
+msgid "Book was updated correctly"
+msgstr ""
+
+#: .\texts\actions.py:347
+msgid "Book was not updated correctly!!!"
+msgstr ""
+
+#: .\texts\actions.py:360
+msgid "Bool was deleted correctly"
+msgstr ""
+
+#: .\texts\actions.py:364
+msgid "Book was not deleted correctly!!!"
+msgstr ""
+
+#: .\texts\actions.py:370
+msgid "Called action absents in the system!"
+msgstr ""
+
+#: .\texts\actions.py:397
+msgid "Action field is absent in the request! POST::"
+msgstr ""
+
+#: .\texts\actions.py:402
+msgid "Wrong request format!"
+msgstr ""
+
+#: .\texts\actions.py:417 .\texts\actions.py:446
+msgid "Attrs container is absent in the data!"
+msgstr ""
+
+#: .\texts\actions.py:421
+msgid "Book entity is absent in the data!"
+msgstr ""
+
+#: .\texts\actions.py:425
+msgid "Texts collection is absent in the data!"
+msgstr ""
+
+#: .\texts\actions.py:431
+msgid "Book was not find in the system!"
+msgstr ""
+
+#: .\texts\actions.py:439
+msgid "Book text list updated successfully!"
+msgstr ""
+
+#: .\texts\actions.py:457
+msgid "Wrong entity type!"
+msgstr ""
+
+#: .\texts\apps.py:88
+msgid "Login"
+msgstr ""
+
+#: .\texts\apps.py:89
+msgid "Logout"
+msgstr ""
+
+#: .\texts\apps.py:90
+msgid "Username or email"
+msgstr ""
+
+#: .\texts\apps.py:91
+msgid "Email"
+msgstr ""
+
+#: .\texts\apps.py:92
+msgid "Password"
+msgstr ""
+
+#: .\texts\apps.py:93
+msgid "Send"
+msgstr ""
+
+#: .\texts\apps.py:94
+msgid "Insert registration data:"
+msgstr ""
+
+#: .\texts\apps.py:95
+msgid "No"
+msgstr ""
+
+#: .\texts\apps.py:96
+msgid "Yes"
+msgstr ""
+
+#: .\texts\apps.py:97
+msgid "Read"
+msgstr ""
+
+#: .\texts\apps.py:98
+msgid "Do you really want to logout?"
+msgstr ""
+
+#: .\texts\apps.py:99
+msgid "Alias"
+msgstr ""
+
+#: .\texts\apps.py:100
+msgid "Title"
+msgstr ""
+
+#: .\texts\apps.py:101
+msgid "ID"
+msgstr ""
+
+#: .\texts\apps.py:102
+msgid "Edt text"
+msgstr ""
+
+#: .\texts\apps.py:103
+msgid "Description"
+msgstr ""
+
+#: .\texts\apps.py:104
+msgid "Order"
+msgstr ""
+
+#: .\texts\apps.py:105
+msgid "Source"
+msgstr ""
+
+#: .\texts\apps.py:106
+msgid "Cover"
+msgstr ""
+
+#: .\texts\apps.py:107 .\texts\templates\texts\text.html:40
+msgid "Author"
+msgstr "Authors"
+
+#: .\texts\apps.py:108 .\texts\templates\texts\base.html:43
+msgid "Authors"
+msgstr "Authors"
+
+#: .\texts\apps.py:109
+msgid "Create text"
+msgstr ""
+
+#: .\texts\apps.py:110
+#, fuzzy
+#| msgid "Text author page"
+msgid "Create author"
+msgstr "The author page"
+
+#: .\texts\apps.py:111
+#, fuzzy
+#| msgid "Author"
+msgid "Edt author"
+msgstr "Authors"
+
+#: .\texts\apps.py:112
+msgid "User of author"
+msgstr ""
+
+#: .\texts\apps.py:113
+msgid "First name"
+msgstr ""
+
+#: .\texts\apps.py:114
+msgid "Middle name"
+msgstr ""
+
+#: .\texts\apps.py:115
+msgid "Last name"
+msgstr ""
+
+#: .\texts\apps.py:116
+msgid "Photo"
+msgstr ""
+
+#: .\texts\apps.py:117 .\texts\templates\texts\author.html:15
+msgid "About"
+msgstr ""
+
+#: .\texts\apps.py:118
+msgid "Do you really want to delete text \"%n\" ?"
+msgstr ""
+
+#: .\texts\apps.py:119
+msgid "Do you really want to delete author - %n ?"
+msgstr ""
+
+#: .\texts\apps.py:120
+msgid "Do you really want to delete book \"%n\" ?"
+msgstr ""
+
+#: .\texts\apps.py:121
+msgid "Do you really want to delete text part \"%n\" ?"
+msgstr ""
+
+#: .\texts\apps.py:122
+msgid "Add text"
+msgstr ""
+
+#: .\texts\apps.py:123
+#, fuzzy
+#| msgid "Book contents"
+msgid "Content"
+msgstr "Book contents"
+
+#: .\texts\apps.py:124
+#, fuzzy
+#| msgid "Next text part"
+msgid "Edt text part"
+msgstr "Next text part"
+
+#: .\texts\apps.py:125
+msgid "Picture"
+msgstr ""
+
+#: .\texts\apps.py:126
+msgid "in progress"
+msgstr ""
+
+#: .\texts\apps.py:127
+msgid "Type"
+msgstr ""
+
+#: .\texts\apps.py:128
+msgid "Subtitle"
+msgstr ""
+
+#: .\texts\apps.py:129
+msgid "Name"
+msgstr ""
+
+#: .\texts\apps.py:130
+msgid "Video"
+msgstr ""
+
+#: .\texts\apps.py:131
+msgid "Download epub"
+msgstr ""
+
+#: .\texts\apps.py:132
+msgid "Your download link:"
+msgstr ""
+
+#: .\texts\models.py:172 .\texts\structure.py:186
+msgid "details"
+msgstr ""
+
+#: .\texts\templates\texts\author.html:40
+#: .\texts\templates\texts\authors.html:45
+msgid "Authors books"
+msgstr "Authors"
+
+#: .\texts\templates\texts\author.html:42
+#: .\texts\templates\texts\authors.html:42
+msgid "Authors texts"
+msgstr "Authors"
+
+#: .\texts\templates\texts\authors.html:5
+#: .\texts\templates\texts\authors.html:7
+#: .\texts\templates\texts\authors.html:13
+msgid "The authors list"
+msgstr "The authors list"
+
+#: .\texts\templates\texts\authors.html:39
+#: .\texts\templates\texts\books.html:58
+msgid "Info"
+msgstr ""
+
+#: .\texts\templates\texts\base.html:37
+msgid "Home"
+msgstr "Home"
+
+#: .\texts\templates\texts\base.html:40
+msgid "Books"
+msgstr "Books"
+
+#: .\texts\templates\texts\base.html:46
+msgid "search"
+msgstr ""
+
+#: .\texts\templates\texts\base.html:46
+msgid "to seek"
+msgstr ""
+
+#: .\texts\templates\texts\book.html:47 .\texts\templates\texts\books.html:60
+msgid "To read"
+msgstr "To read"
+
+#: .\texts\templates\texts\book.html:53
+#: .\texts\templates\texts\text_in_book.html:5
+msgid "Book contents"
+msgstr "Book contents"
+
+#: .\texts\templates\texts\books.html:6 .\texts\templates\texts\books.html:13
+#: .\texts\templates\texts\books.html:21
+msgid "The books list"
+msgstr "The books list"
+
+#: .\texts\templates\texts\books.html:9 .\texts\templates\texts\books.html:15
+#: .\texts\templates\texts\books.html:24
+msgid "The books of"
+msgstr "The books of"
+
+#: .\texts\templates\texts\main.html:46
+#, fuzzy
+#| msgid "From the book:"
+msgid "Go to book"
+msgstr "From the book:"
+
+#: .\texts\templates\texts\main.html:59
+#, fuzzy
+#| msgid "Next text part"
+msgid "Stared texts"
+msgstr "Next text part"
+
+#: .\texts\templates\texts\main.html:90
+#, fuzzy
+#| msgid "Authors texts"
+msgid "Latest texts"
+msgstr "Authors"
+
+#: .\texts\templates\texts\r_author.html:32
+msgid "To the main page"
+msgstr ""
+
+#: .\texts\templates\texts\search.html:6
+msgid "Search result for:"
+msgstr ""
+
+#: .\texts\templates\texts\text.html:33
+msgid "From_the_books:"
+msgstr "From the books:"
+
+#: .\texts\templates\texts\text.html:47 .\texts\templates\texts\texts.html:63
+msgid "Text in the process of writing"
+msgstr ""
+
+#: .\texts\templates\texts\text.html:55
+#: .\texts\templates\texts\text_in_book.html:84
+#: .\texts\templates\texts\texts.html:55
+msgid "Stared text"
+msgstr ""
+
+#: .\texts\templates\texts\text.html:98
+msgid "Text contents"
+msgstr "Text contents"
+
+#: .\texts\templates\texts\text.html:114
+#: .\texts\templates\texts\text_in_book.html:48
+msgid "Previous text part"
+msgstr "Previous text part"
+
+#: .\texts\templates\texts\text.html:121
+#: .\texts\templates\texts\text_in_book.html:55
+msgid "Text author page"
+msgstr "The author page"
+
+#: .\texts\templates\texts\text.html:129
+#: .\texts\templates\texts\text_in_book.html:69
+msgid "Next text part"
+msgstr "Next text part"
+
+#: .\texts\templates\texts\text.html:137
+#, fuzzy
+#| msgid "Next text part"
+msgid "Stared text part"
+msgstr "Next text part"
+
+#: .\texts\templates\texts\text_in_book.html:32
+msgid "From the book:"
+msgstr "From the book:"
+
+#: .\texts\templates\texts\text_in_book.html:36
+msgid "Author:"
+msgstr "Author:"
+
+#: .\texts\templates\texts\text_in_book.html:41
+msgid "Previous text in the book"
+msgstr "Previous text in the book"
+
+#: .\texts\templates\texts\text_in_book.html:63
+msgid "To books contents:"
+msgstr "To books contents:"
+
+#: .\texts\templates\texts\text_in_book.html:76
+msgid "Next text in the book"
+msgstr "Next text in the book"
+
+#: .\texts\templates\texts\texts.html:6 .\texts\templates\texts\texts.html:13
+#: .\texts\templates\texts\texts.html:23
+msgid "the_last_texts_list"
+msgstr "New publications"
+
+#: .\texts\templates\texts\texts.html:9 .\texts\templates\texts\texts.html:15
+#: .\texts\templates\texts\texts.html:25
+msgid "the_texts_of"
+msgstr "The texts of"

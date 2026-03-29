@@ -1,0 +1,125 @@
+{% extends "texts/root.html" %}
+{% load static %}
+{% load i18n %}
+{% block content %}
+    <div class="m-3 global-container author-global-container d-flex justify-content-center">
+        <div class="inner-global-container-text">
+            <H2 class="nav-headers mb-3"><a href="/root">{{ TEXTS_CONFIG.structure_name }}</a></H2>
+            <h1 class="structure-header mb-3"><a
+                    href="/root/author/{{ builder.c_author.alias }}/">{% trans TEXTS_CONFIG.str_author_definition %} {{ builder.c_author.order |safe }}
+                &ndash; {{ builder.c_author.full_name |safe }}</a>
+                <div class="mt-2">{{ builder.c_text.title | safe }}</div>
+            </h1>
+            <div class="d-flex justify-content-between mb-4">
+                <div class="list-image">
+                    {% if builder.c_text.image %}
+                        <image-viewer :image="{{ builder.c_text.image.img_to_json | safe }}"></image-viewer>
+                    {% endif %}
+                </div>
+                <div class="list-image">
+                    {% if builder.c_author.image %}
+                        <image-viewer :image="{{ builder.c_author.image.img_to_json | safe }}"></image-viewer>
+                    {% endif %}
+                </div>
+            </div>
+            {% if user.is_staff %}
+                <div class="d-flex mb-3">
+                    <text-part-edit-interface v-bind:mod="1" v-bind:user="user"
+                                              v-bind:text="{{ builder.c_text.min_data }}"
+                                              v-bind:part="{}"></text-part-edit-interface>
+                    |
+                    <text-edit-interface v-bind:mod="2" v-bind:struct="1" v-bind:type="2" v-bind:user="user"
+                                         v-bind:text="{{ builder.c_text.min_data }}"
+                                         v-bind:author="{{ builder.c_author.min_data }}"></text-edit-interface>
+                </div>
+            {% endif %}
+            {% if builder.c_text.about %}
+                <p class="text-list-about lead">
+                    {{ builder.c_text.about | safe }}
+                </p>
+            {% endif %}
+            {% if builder.c_text.role != 1 %}
+                <div class="text-list>">
+                    {% for part in  builder.c_text.text_full_parts_list %}
+                        <div class="text-in-list-cont mt-2 mb-4 pb-4">
+                            <h2 class="material-in-list-header"><a
+                                    href="/root/material/{{ builder.c_author.alias }}/{{ part.id }}/">{{ part.title | safe }}</a>
+                            </h2>
+                            <div class="d-flex material-in-list-body flex-md-nowrap flex-wrap">
+                                {% if part.image %}
+                                    <div class="material-in-list-img list-thumb pr-3">
+                                        <img src="/media/{{ part.image.image }}" alt=""
+                                             class="img-thumbnail structure-img-thumb"/>
+                                    </div>
+                                {% endif %}
+                                <div class="material-in-list-text">
+                                    <a href="/root/material/{{ builder.c_author.alias }}/{{ part.id }}/">
+                                        {% if part.subtitle %}
+                                            <h4>{{ part.subtitle }}</h4>
+                                        {% endif %}
+                                        {% if part.name %}
+                                            <div class="lead pb-2">{{ part.name }}</div>
+                                        {% endif %}
+                                        {% if part.video %}
+                                            <div class="list-video-cont">{{ part.video | safe }}</div>
+                                        {% endif %}
+                                        {% if part.content %}
+                                            <div>
+                                                {{ part.cut_content | safe }}...
+                                            </div>
+                                        {% endif %}
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+            {% if builder.c_text.role == 1 %}
+                <div class="d-flex flex-wrap">
+                    {% for part in  builder.c_text.text_full_parts_list %}
+                        <div class="gallery-card-cont mb-3 mr-3">
+                            <div class="card">
+                                {% if part.image %}
+                                    <image-viewer image_class="extendable card-img-top"
+                                                  v-bind:owner="{{ part.to_json }}"
+                                                  :image="{{ part.image.img_to_json }}"></image-viewer>
+                                {% endif %}
+                                <div class="card-body">
+                                    <h5 class="card-title">{{ part.title | safe }}</h5>
+                                    {% if part.subtitle %}
+                                        <div class="card-text pb-2">{{ part.subtitle | safe }}</div>
+                                    {% endif %}
+                                    {% if user.is_staff %}
+                                        <a href="/root/material/{{ builder.c_author.alias }}/{{ part.id }}/"
+                                           class="">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                                 fill="currentColor" class="bi bi-arrow-right-circle"
+                                                 viewBox="0 0 16 16">
+                                                <path fill-rule="evenodd"
+                                                      d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8zm15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H4.5z"/>
+                                            </svg>
+                                        </a>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        </div>
+    </div>
+{% endblock %}
+{% block page_data_js_vars %}
+    <script type="text/javascript">
+        redFish.pageData.authorData = {{ builder.c_author.to_json | safe }};
+        redFish.pageData.textData = {{ builder.c_text.to_json | safe }};
+        redFish.pageData.authorsList =
+        {{ builder.author_list_min_json_data | safe }};
+        {% if builder.c_text.image %}
+            redFish.pageData.textData.image_link = "/media/{{ builder.c_text.image.image }}";
+        {% else %}
+            redFish.pageData.textData.image_link = '';
+        {% endif %}
+    </script>
+{% endblock %}

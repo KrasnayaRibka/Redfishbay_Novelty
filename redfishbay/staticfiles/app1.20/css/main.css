@@ -1,0 +1,402 @@
+H1 {
+    font-size: 1.7rem;
+    padding-left: 0;
+}
+
+H2 {
+    font-size: 1.5rem;
+    color: #411F1F;
+    padding-left: 0;
+}
+
+h3, h4 {
+    font-size: 1.2rem;
+    padding-left: 0;
+}
+
+a {
+    color: black;
+}
+
+
+a:hover {
+    color: #580101;
+}
+a.card-link:hover {
+    color: #580101;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: black;
+}
+
+a.link-in-text {
+    color: darkred;
+    text-decoration: underline;
+}
+a.link-in-text:hover {
+    color: red;
+}
+a.link-in-text:visited {
+    color: darkred;
+}
+
+.bg-redfisbay {
+    background-color: #411F1F;
+    color: whitesmoke;
+}
+.redfisbay{
+    min-height: 1000px;
+}
+
+.list-group .list-group-item.active {
+    background-color: #580101;
+    color: white;
+    border-color: #580101;
+}
+
+.list-group .list-group-item.active a, .copyright a {
+    color: white;
+}
+
+.list-group .list-group-item.active a:hover, .copyright a:hover {
+    color: wheat;
+}
+
+.list-group .list-group-item.active a:visited, .copyright a:visited {
+    color: white;
+}
+
+.nav-menu-cont {
+    position: fixed;
+    width: 100%;
+    bottom: 10px;
+    left: 0;
+}
+.redfisbay .navbar-brand img{
+    width: 90px;
+    height: 30px;
+}
+
+.top-space {
+    margin-top: 4rem;
+}
+
+.authors_content {
+    max-width: 600px;
+}
+
+.card.author-body {
+    min-width: 150px;
+}
+
+img.book_image {
+    max-width: 300px;
+}
+
+img.book_image.book_image_in_list {
+    width: 100%;
+}
+
+.card.book-body {
+    max-width: 250px;
+}
+
+img.text-part-image {
+    max-width: 300px;
+}
+
+img.text-part-small-image {
+    max-width: 100px;
+}
+
+img.img-red-fish.img_xl{
+    max-width: 300px;
+}
+img.img-red-fish.img_l{
+    max-width: 300px;
+}
+img.img-red-fish.img_m{
+    max-width: 200px;
+}
+img.img-red-fish.img_s{
+    max-width: 100px;
+}
+img.img-red-fish.img_xs{
+    max-width: 100px;
+}
+
+.text-part-image-cont {
+    min-width: 300px;
+}
+
+.footer {
+    width: 100%;
+    min-height: 100px;
+}
+
+.part-content {
+    min-width: 300px;
+    max-width: 600px;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: gray;
+}
+
+.image_container {
+    max-width: 300px;
+}
+
+.image_container img {
+    width: 100%;
+}
+
+.spinner-container {
+    margin-top: 200px;
+}
+
+.waite-screen_spinner {
+    width: 4em;
+    height: 4em;
+}
+
+.img-cont {
+    width: 150px;
+    height: 200px;
+    background-color: #411F1F;
+    overflow: hidden;
+    text-align: center;
+}
+
+.widget-texts-cont {
+    height: 200px;
+    width: 300px;
+    overflow: hidden;
+}
+
+.widget-title {
+    width: 100%;
+}
+
+.text-widget img {
+    width: auto;
+    max-height: 100%;
+}
+
+.parts-list {
+    max-width: 300px;
+}
+
+.about-cont {
+    max-width: 400px;
+}
+
+.card.author-body {
+    width: 250px
+}
+
+.card.text-body {
+    width: 250px
+}
+
+.card.author-body-single {
+    max-width: 500px;
+}
+
+.structure-body H1, .structure-body H2, .structure-body H3, .structure-body H4, .structure-body strong {
+    color: #343543;
+}
+
+/* Babylon Structure CCS */
+H1.root-page-header {
+    font-size: 1rem;
+    color: lightslategray;
+}
+
+h2.structure-header {
+    color: #343543;
+    font-size: 1.5rem;
+}
+
+h3.structure-header {
+    color: #343543;
+    font-size: 1.5rem;
+}
+
+.footer-structure {
+    padding: 30px;
+    background-color: #343543
+}
+
+.container-fluid.structure {
+    padding-right: 0;
+    padding-left: 0;
+}
+
+.structure .content {
+    min-height: 1000px;
+}
+
+.root-part.declaration {
+    position: relative;
+    float: right;
+    width: 60%;
+    z-index: 102;
+}
+
+.logo-prize {
+    position: relative;
+    width: 100%;
+    z-index: 102;
+}
+
+.logo-prize-cont{
+    width: 40%;
+    float: left;
+}
+
+.global-container {
+}
+
+.inner-global-container, .inner-global-container-author {
+    max-width: 1100px;
+    width: 100%;
+}
+
+.inner-global-container-text {
+    max-width: 700px;
+    width: 100%;
+}
+.maine-text-image{
+    overflow: hidden;
+    width: 300px;
+}
+
+.str-current-author-image-container {
+
+}
+
+.str-current-author-image-container img {
+    width: 300px;
+    border-radius: 150px;
+    background-color: #343543;
+    padding: 0;
+    border: 0;
+}
+
+.img-thumbnail.structure-img-thumb {
+    border-radius: 150px;
+    background-color: #343543;
+    padding: 0;
+    border: 0;
+    max-height: 100%;
+}
+.list-image{
+    max-width: 200px;
+    max-height: 200px;
+}
+
+.list-thumb {
+    width: 30%;
+    min-width: 200px;
+}
+
+.w-30 {
+    width: 30%
+}
+
+h3.str-current-author-data-cont {
+    color: #343543;
+}
+
+.fon-order {
+    color: #BBF1EC;
+    position: absolute;
+    font-weight: bold;
+    font-size: 300px;
+    height: 200px;
+    line-height: 30px;
+}
+
+.last-author-body {
+    position: relative;
+}
+
+.middle-container {
+    position: relative;
+}
+
+.bottom-container {
+    position: relative;
+}
+
+.top-container {
+    position: relative;
+}
+
+.last-author-list-cont {
+    position: relative;
+}
+
+.author-btn-arrow {
+    position: relative;
+    top: 80px;
+    left: -70px;
+}
+
+.text-in-list {
+    max-height: 300px;
+}
+
+.random-element, .statement-cont {
+    min-width: 350px ;
+}
+.random-element h3, .statement-cont h3 {
+    border-top: 2px solid #343543;
+}
+
+.search-input {
+    background-color: #411F1F;
+}
+
+.row.form-image-area{
+    border-top: 1px solid #ced4da ;
+    border-bottom: 1px solid #ced4da ;
+}
+.extendable{
+    cursor: nwse-resize;
+}
+.gallery-card-cont {
+    width: 320px;
+}
+.logo-prize-cont-mobile{
+    max-width: 200px;
+}
+.str-authors-list{
+    position: relative;
+    min-width: 320px;
+}
+.str-authors-list .str-current-author-data-cont{
+    display: block;
+    width: 30%;
+}
+
+.str-authors-list .str-current-author-image-container img{
+    width: 200px;
+}
+
+.str-authors-list .author-btn-arrow{
+    position: relative;
+    top: 60px;
+    left: -70px;
+}
+.new-main-content {
+    min-height: 1000px;
+    background-image: url("/static/img/fishfone.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

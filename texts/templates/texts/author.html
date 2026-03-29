@@ -1,0 +1,79 @@
+{% extends "texts/base.html" %}
+{% load static %}
+{% load i18n %}
+{% block metatags %}
+    {% if author.description %}
+        <meta name="description" content="{{ author.description|striptags }}">
+        <meta property="og:description" content="{{ author.description|striptags }}">
+    {% else %}
+        <meta name="description" content="{{ TEXTS_CONFIG.base_description }}">
+        <meta property="og:description" content="{{ TEXTS_CONFIG.base_description }}">
+    {% endif %}
+    {% if author.keywords %}
+        <meta name="keywords" content="{{ author.keywords }}">
+        <meta property="og:keywords" content="{{ author.keywords }}">
+    {% else %}
+        <meta name="keywords" content="{{ TEXTS_CONFIG.base_keywords }}">
+        <meta property="og:keywords" content="{{ TEXTS_CONFIG.base_keywords }}">
+    {% endif %}
+    <meta property="og:title" content="{{ author.full_name | safe }} {% trans "About" %}">
+    <meta property="og:url" content="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+    {% if author.image %}
+        <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}/media/{{ author.image.image }}">
+    {% endif %}
+    <title>{{ author.full_name | safe }} {% trans "About" %}</title>
+    <meta property="og:title" content="{{ author.full_name | safe }} {% trans "About" %}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{% trans TEXTS_CONFIG.site_name %}">
+    <meta property="og:locale" content="en_US">
+{% endblock %}
+{% block content %}
+    <H1 class="book-list-header page-header m-0 m-md-3">
+        {{ author.full_name }}
+    </H1>
+    <div class="author d-flex flex-wrap m-0 m-md-3">
+        <div class="card author-body-single">
+            {% if author.image is None %}
+                <svg class="bd-placeholder-img card-img-top" width="100" height="150" xmlns="http://www.w3.org/2000/svg"
+                     aria-label="Placeholder: Изображение" preserveAspectRatio="xMidYMid slice" role="img"
+                     focusable="false">
+                    <title>Placeholder</title>
+                    <rect width="100%" height="100%" fill="#868e96"></rect>
+                    <text x="10%" y="40%" fill="#dee2e6" dy="1em">{{ author.full_name }}</text>
+                </svg>
+            {% else %}
+                <image-viewer :type="1"
+                              image_class="img-thumbnail img-red-fish extendable"
+                              :image="{{ author.image.img_to_json | safe }}"></image-viewer>
+            {% endif %}
+            <div class="card-body">
+                <div class="d-flex">
+                    <div class="btn-group mr-2" role="group">
+                        <a href="/books/{{ author.alias }}" type="button"
+                           class="btn btn-outline-secondary">{% trans "Authors books" %}</a>
+                        <a href="/texts/{{ author.alias }}" type="button"
+                           class="btn btn-outline-secondary">{% trans "Authors texts" %}</a>
+                    </div>
+                    <author-edit-interface v-bind:mod="2" v-bind:user="user"
+                                           v-bind:author="{{ author.min_data }}"></author-edit-interface>
+                </div>
+                {% if author.about != '' %}
+                    <div class="author-about card-text mt-2">
+                        {{ author.about | safe }}
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+{% endblock %}
+{% block page_data_js_vars %}
+    <script type="text/javascript">
+        redFish.pageData.authorData =
+            {{ author.to_json | safe }}
+            {% if author.image %}
+                redFish.pageData.authorData.image_link = "/media/{{ author.image.image }}";
+            {% else %}
+                redFish.pageData.authorData.image_link = '';
+            {% endif %}
+    </script>
+{% endblock %}

@@ -1,0 +1,65 @@
+{% load static %}
+{% load i18n %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block metatags %}
+        <meta name="description" content="{{ TEXTS_CONFIG.root_description }}">
+        <meta name="keywords" content="{{ TEXTS_CONFIG.root_keywords }}">
+        <title>{% trans TEXTS_CONFIG.root_title %}</title>
+    {% endblock %}
+    <link rel="stylesheet" href="{% static 'depends/jquery-ui/jquery-ui.min.css' %}">
+    <link rel="stylesheet" href="{% static 'depends/bootstrap4/css/bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'depends/quill/quill.core.css' %}">
+    <link rel="stylesheet" href="{% static 'depends/quill/quill.snow.css' %}">
+    <link rel="stylesheet" href="{% static 'depends/quill/quill.bubble.css' %}">
+    <!-- Redfish css -->
+    <link rel="stylesheet" href="{% static TEXTS_CONFIG.css_link %}">
+    <style>
+        .content {
+            background: url("{% static 'img/tower.svg' %}") no-repeat bottom;
+        }
+    </style>
+</head>
+<body class="structure-body">
+<div id="app_container" class="container-fluid structure">
+    <form action="">{% csrf_token %}</form>
+    <div class="content">
+        {% block content %}{% endblock %}
+    </div>
+    <div class="d-flex footer-structure">
+        <user-block v-bind:lar="lar" v-bind:user="user"></user-block>
+        <modal-window v-bind:mw_content="mw_content"></modal-window>
+    </div>
+</div>
+<script type="text/javascript" src="{% static 'depends/jquery-3.6.0.min.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/js.cookie.min.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/jquery-ui/jquery-ui.min.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/underscore-min.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/quill/quill.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/vue.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/vue-quill-editor.js' %}"></script>
+<script src="{% static 'depends/vue-single-select.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/axios.min.js' %}"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-b5kHyXgcpbZJO/tY9Ul7kGkf1S0CWuKcCD38l8YkeH8z8QjE0GmW1gYU5S9FOnJ0"
+        crossorigin="anonymous"></script>
+<!-- <script type="text/javascript" src="{% static 'depends/bootstrap4/js/bootstrap.bundle.js' %}"></script> -->
+<!-- Redfish js app -->
+<script type="text/javascript" src="{% static TEXTS_CONFIG.js_app_link %}"></script>
+<script type="text/javascript">
+    redFish.config = {{ TEXTS_CONFIG_JS | safe }};
+    redFish.dict = {{ JS_TRANSLATION | safe }};
+    redFish.currentUser = {{ CURRENT_USER_JS | safe }};
+    redFish.lastActionResult = {{ ar | safe }};
+    redFish.pageData.pageType = "{{ pageType | safe }}";
+</script>
+{% block page_data_js_vars %}{% endblock %}
+<script type="text/javascript">
+    redFish.startApplication();
+</script>
+</body>
+</html>

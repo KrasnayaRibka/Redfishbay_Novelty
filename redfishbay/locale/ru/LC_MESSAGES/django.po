@@ -1,0 +1,2502 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-17 18:08+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n"
+"%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: .\ttt\email.py:67 .\ttt\email.py:174
+msgid "Not accessible"
+msgstr ""
+
+#: .\ttt\email.py:73
+msgid "No email address is available."
+msgstr ""
+
+#: .\ttt\email.py:80
+msgid "{} - Verification Code"
+msgstr ""
+
+#: .\ttt\email.py:91
+msgid "Failed to send the code to email."
+msgstr ""
+
+#: .\ttt\email.py:95
+msgid ""
+"A verification code was sent to {}. Check your email and enter the code."
+msgstr ""
+
+#: .\ttt\email.py:150
+msgid "User has not registered for email authentication"
+msgstr ""
+
+#: .\ttt\email.py:185
+msgid "Email Authentication"
+msgstr ""
+
+#: .\ttt\email.py:232
+msgid "Enter the email address to send a code"
+msgstr ""
+
+#: .\ttt\email.py:233
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1589
+msgid "Email address"
+msgstr ""
+
+#: .\ttt\email.py:235
+msgid "Note"
+msgstr ""
+
+#: .\ttt\email.py:237
+msgid ""
+"This email address will only be used by the authentication purpose. It will "
+"not update the user's email address."
+msgstr ""
+
+#: .\ttt\email.py:267
+msgid "Enter code here"
+msgstr ""
+
+#: .\ttt\email.py:284
+msgid "Email Authentication registered successfully."
+msgstr ""
+
+#: .\ttt\email.py:291
+msgid "Invalid code"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\_termui_impl.py:496
+#, python-brace-format
+msgid "{editor}: Editing failed"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\_termui_impl.py:500
+#, python-brace-format
+msgid "{editor}: Editing failed: {e}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\_unicodefun.py:20
+msgid ""
+"Click will abort further execution because Python was configured to use "
+"ASCII as encoding for the environment. Consult https://click.palletsprojects."
+"com/unicode-support/ for mitigation steps."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\_unicodefun.py:56
+msgid ""
+"Additional information: on this system no suitable UTF-8 locales were "
+"discovered. This most likely requires resolving by reconfiguring the locale "
+"system."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\_unicodefun.py:65
+msgid ""
+"This system supports the C.UTF-8 locale which is recommended. You might be "
+"able to resolve your issue by exporting the following environment variables:"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\_unicodefun.py:75
+#, python-brace-format
+msgid ""
+"This system lists some UTF-8 supporting locales that you can pick from. The "
+"following suitable locales were discovered: {locales}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\_unicodefun.py:93
+msgid ""
+"Click discovered that you exported a UTF-8 locale but the locale system "
+"could not pick up from it because it does not exist. The exported locale is "
+"{locale!r} but it is not supported."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:1095
+msgid "Aborted!"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:1279
+#: .\venv\Lib\site-packages\click\decorators.py:434
+msgid "Show this message and exit."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:1308
+#: .\venv\Lib\site-packages\click\core.py:1334
+#, python-brace-format
+msgid "(Deprecated) {text}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:1351
+msgid "Options"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:1375
+#, python-brace-format
+msgid "Got unexpected extra argument ({args})"
+msgid_plural "Got unexpected extra arguments ({args})"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: .\venv\Lib\site-packages\click\core.py:1390
+msgid "DeprecationWarning: The command {name!r} is deprecated."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:1607
+msgid "Commands"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:1639
+msgid "Missing command."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:1717
+msgid "No such command {name!r}."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:2258
+msgid "Value must be an iterable."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:2278
+#, python-brace-format
+msgid "Takes {nargs} values but 1 was given."
+msgid_plural "Takes {nargs} values but {len} were given."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: .\venv\Lib\site-packages\click\core.py:2701
+#, python-brace-format
+msgid "env var: {var}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:2724
+msgid "(dynamic)"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:2735
+#, python-brace-format
+msgid "default: {default}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\core.py:2748
+msgid "required"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\decorators.py:339
+#, python-format
+msgid "%(prog)s, version %(version)s"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\decorators.py:403
+msgid "Show the version and exit."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:43
+#: .\venv\Lib\site-packages\click\exceptions.py:79
+#, python-brace-format
+msgid "Error: {message}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:71
+#, python-brace-format
+msgid "Try '{command} {option}' for help."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:120
+#, python-brace-format
+msgid "Invalid value: {message}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:122
+#, python-brace-format
+msgid "Invalid value for {param_hint}: {message}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:178
+msgid "Missing argument"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:180
+msgid "Missing option"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:182
+msgid "Missing parameter"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:184
+#, python-brace-format
+msgid "Missing {param_type}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:191
+#, python-brace-format
+msgid "Missing parameter: {param_name}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:211
+#, python-brace-format
+msgid "No such option: {name}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:223
+#, python-brace-format
+msgid "Did you mean {possibility}?"
+msgid_plural "(Possible options: {possibilities})"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:261
+msgid "unknown error"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\exceptions.py:268
+msgid "Could not open file {filename!r}: {message}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\parser.py:231
+msgid "Argument {name!r} takes {nargs} values."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\parser.py:413
+msgid "Option {name!r} does not take a value."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\parser.py:474
+msgid "Option {name!r} requires an argument."
+msgid_plural "Option {name!r} requires {nargs} arguments."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: .\venv\Lib\site-packages\click\shell_completion.py:316
+msgid "Shell completion is not supported for Bash versions older than 4.4."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\shell_completion.py:322
+msgid "Couldn't detect Bash version, shell completion is not supported."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\termui.py:161
+msgid "Repeat for confirmation"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\termui.py:178
+msgid "Error: The value you entered was invalid."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\termui.py:180
+#, python-brace-format
+msgid "Error: {e.message}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\termui.py:191
+msgid "Error: The two entered values do not match."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\termui.py:247
+msgid "Error: invalid input"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\termui.py:798
+msgid "Press any key to continue..."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:258
+#, python-brace-format
+msgid ""
+"Choose from:\n"
+"\t{choices}"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:290
+msgid "{value!r} is not {choice}."
+msgid_plural "{value!r} is not one of {choices}."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: .\venv\Lib\site-packages\click\types.py:380
+msgid "{value!r} does not match the format {format}."
+msgid_plural "{value!r} does not match the formats {formats}."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: .\venv\Lib\site-packages\click\types.py:402
+msgid "{value!r} is not a valid {number_type}."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:458
+#, python-brace-format
+msgid "{value} is not in the range {range}."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:599
+msgid "{value!r} is not a valid boolean."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:623
+msgid "{value!r} is not a valid UUID."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:801
+msgid "file"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:803
+msgid "directory"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:805
+msgid "path"
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:851
+msgid "{name} {filename!r} does not exist."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:860
+msgid "{name} {filename!r} is a file."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:868
+msgid "{name} {filename!r} is a directory."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:876
+msgid "{name} {filename!r} is not writable."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:884
+msgid "{name} {filename!r} is not readable."
+msgstr ""
+
+#: .\venv\Lib\site-packages\click\types.py:951
+#, python-brace-format
+msgid "{len_type} values are required, but {len_value} was given."
+msgid_plural "{len_type} values are required, but {len_value} were given."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: .\venv\Lib\site-packages\django\contrib\messages\apps.py:7
+msgid "Messages"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\contrib\sitemaps\apps.py:7
+msgid "Site Maps"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\contrib\staticfiles\apps.py:9
+msgid "Static Files"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\contrib\syndication\apps.py:7
+msgid "Syndication"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\paginator.py:48
+msgid "That page number is not an integer"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\paginator.py:50
+msgid "That page number is less than 1"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\paginator.py:55
+msgid "That page contains no results"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:20
+msgid "Enter a valid value."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:91
+#: .\venv\Lib\site-packages\django\forms\fields.py:671
+msgid "Enter a valid URL."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:145
+msgid "Enter a valid integer."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:156
+msgid "Enter a valid email address."
+msgstr ""
+
+#. Translators: "letters" means latin letters: a-z and A-Z.
+#: .\venv\Lib\site-packages\django\core\validators.py:230
+msgid ""
+"Enter a valid “slug” consisting of letters, numbers, underscores or hyphens."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:237
+msgid ""
+"Enter a valid “slug” consisting of Unicode letters, numbers, underscores, or "
+"hyphens."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:246
+#: .\venv\Lib\site-packages\django\core\validators.py:266
+msgid "Enter a valid IPv4 address."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:251
+#: .\venv\Lib\site-packages\django\core\validators.py:267
+msgid "Enter a valid IPv6 address."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:261
+#: .\venv\Lib\site-packages\django\core\validators.py:265
+msgid "Enter a valid IPv4 or IPv6 address."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:295
+msgid "Enter only digits separated by commas."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:301
+#, python-format
+msgid "Ensure this value is %(limit_value)s (it is %(show_value)s)."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:334
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:343
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:353
+#, python-format
+msgid ""
+"Ensure this value has at least %(limit_value)d character (it has "
+"%(show_value)d)."
+msgid_plural ""
+"Ensure this value has at least %(limit_value)d characters (it has "
+"%(show_value)d)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:368
+#, python-format
+msgid ""
+"Ensure this value has at most %(limit_value)d character (it has "
+"%(show_value)d)."
+msgid_plural ""
+"Ensure this value has at most %(limit_value)d characters (it has "
+"%(show_value)d)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:387
+#: .\venv\Lib\site-packages\django\forms\fields.py:292
+#: .\venv\Lib\site-packages\django\forms\fields.py:327
+msgid "Enter a number."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:389
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:394
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:399
+#, python-format
+msgid ""
+"Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural ""
+"Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:461
+#, python-format
+msgid ""
+"File extension “%(extension)s” is not allowed. Allowed extensions are: "
+"%(allowed_extensions)s."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\core\validators.py:513
+msgid "Null characters are not allowed."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\base.py:1190
+#: .\venv\Lib\site-packages\django\forms\models.py:760
+msgid "and"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\base.py:1192
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:100
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:101
+msgid "This field cannot be null."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:102
+msgid "This field cannot be blank."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:103
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr ""
+
+#. Translators: The 'lookup_type' is one of 'date', 'year' or 'month'.
+#. Eg: "Title must be unique for pub_date year"
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:107
+#, python-format
+msgid ""
+"%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:126
+#, python-format
+msgid "Field of type: %(field_type)s"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:939
+#, python-format
+msgid "“%(value)s” value must be either True or False."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:940
+#, python-format
+msgid "“%(value)s” value must be either True, False, or None."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:942
+msgid "Boolean (Either True or False)"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:983
+#, python-format
+msgid "String (up to %(max_length)s)"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1047
+msgid "Comma-separated integers"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1096
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid date format. It must be in YYYY-MM-DD "
+"format."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1098
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1241
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (YYYY-MM-DD) but it is an invalid "
+"date."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1101
+msgid "Date (without time)"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1239
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in YYYY-MM-DD HH:MM[:ss[."
+"uuuuuu]][TZ] format."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1243
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (YYYY-MM-DD HH:MM[:ss[.uuuuuu]]"
+"[TZ]) but it is an invalid date/time."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1247
+msgid "Date (with time)"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1395
+#, python-format
+msgid "“%(value)s” value must be a decimal number."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1397
+msgid "Decimal number"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1536
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in [DD] [[HH:]MM:]ss[."
+"uuuuuu] format."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1539
+msgid "Duration"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1612
+msgid "File path"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1678
+#, python-format
+msgid "“%(value)s” value must be a float."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1680
+msgid "Floating point number"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1718
+#, python-format
+msgid "“%(value)s” value must be an integer."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1720
+msgid "Integer"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1803
+msgid "Big (8 byte) integer"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1819
+msgid "IPv4 address"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1850
+msgid "IP address"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1930
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1931
+#, python-format
+msgid "“%(value)s” value must be either None, True or False."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1933
+msgid "Boolean (Either True, False or None)"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1976
+msgid "Positive big integer"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:1989
+msgid "Positive integer"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2002
+msgid "Positive small integer"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2016
+#, python-format
+msgid "Slug (up to %(max_length)s)"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2048
+msgid "Small integer"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2055
+msgid "Text"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2083
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in HH:MM[:ss[.uuuuuu]] "
+"format."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2085
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (HH:MM[:ss[.uuuuuu]]) but it is an "
+"invalid time."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2088
+msgid "Time"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2214
+msgid "URL"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2236
+msgid "Raw binary data"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2301
+#, python-format
+msgid "“%(value)s” is not a valid UUID."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\__init__.py:2303
+msgid "Universally unique identifier"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\files.py:231
+msgid "File"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\files.py:379
+msgid "Image"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\json.py:18
+msgid "A JSON object"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\json.py:20
+msgid "Value must be valid JSON."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:790
+#, python-format
+msgid "%(model)s instance with %(field)s %(value)r does not exist."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:792
+msgid "Foreign Key (type determined by related field)"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1045
+msgid "One-to-one relationship"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1099
+#, python-format
+msgid "%(from)s-%(to)s relationship"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1100
+#, python-format
+msgid "%(from)s-%(to)s relationships"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\db\models\fields\related.py:1142
+msgid "Many-to-many relationship"
+msgstr ""
+
+#. Translators: If found as last label character, these punctuation
+#. characters will prevent the default label_suffix to be appended to the label
+#: .\venv\Lib\site-packages\django\forms\boundfield.py:150
+msgid ":?.!"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:54
+msgid "This field is required."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:247
+msgid "Enter a whole number."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:398
+#: .\venv\Lib\site-packages\django\forms\fields.py:1139
+msgid "Enter a valid date."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:422
+#: .\venv\Lib\site-packages\django\forms\fields.py:1140
+msgid "Enter a valid time."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:450
+msgid "Enter a valid date/time."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:484
+msgid "Enter a valid duration."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:485
+#, python-brace-format
+msgid "The number of days must be between {min_days} and {max_days}."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:545
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:546
+msgid "No file was submitted."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:547
+msgid "The submitted file is empty."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:549
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural ""
+"Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:552
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:613
+msgid ""
+"Upload a valid image. The file you uploaded was either not an image or a "
+"corrupted image."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:775
+#: .\venv\Lib\site-packages\django\forms\fields.py:865
+#: .\venv\Lib\site-packages\django\forms\models.py:1296
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:866
+#: .\venv\Lib\site-packages\django\forms\fields.py:981
+#: .\venv\Lib\site-packages\django\forms\models.py:1295
+msgid "Enter a list of values."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:982
+msgid "Enter a complete value."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:1198
+msgid "Enter a valid UUID."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\fields.py:1228
+msgid "Enter a valid JSON."
+msgstr ""
+
+#. Translators: This is the default suffix added to form field labels
+#: .\venv\Lib\site-packages\django\forms\forms.py:78
+msgid ":"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\forms.py:205
+#, python-format
+msgid "(Hidden field %(name)s) %(error)s"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:93
+msgid "ManagementForm data is missing or has been tampered with"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:345
+#, python-format
+msgid "Please submit %d or fewer forms."
+msgid_plural "Please submit %d or fewer forms."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:352
+#, python-format
+msgid "Please submit %d or more forms."
+msgid_plural "Please submit %d or more forms."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:379
+#: .\venv\Lib\site-packages\django\forms\formsets.py:386
+msgid "Order"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\formsets.py:391
+msgid "Delete"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\models.py:755
+#, python-format
+msgid "Please correct the duplicate data for %(field)s."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\models.py:759
+#, python-format
+msgid "Please correct the duplicate data for %(field)s, which must be unique."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\models.py:765
+#, python-format
+msgid ""
+"Please correct the duplicate data for %(field_name)s which must be unique "
+"for the %(lookup)s in %(date_field)s."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\models.py:774
+msgid "Please correct the duplicate values below."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\models.py:1096
+msgid "The inline value did not match the parent instance."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\models.py:1180
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\models.py:1298
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\utils.py:167
+#, python-format
+msgid ""
+"%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it "
+"may be ambiguous or it may not exist."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:398
+msgid "Clear"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:399
+msgid "Currently"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:400
+msgid "Change"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:709
+msgid "Unknown"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:710
+msgid "Yes"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\forms\widgets.py:711
+msgid "No"
+msgstr ""
+
+#. Translators: Please do not add spaces around commas.
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:790
+msgid "yes,no,maybe"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:819
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:836
+#, python-format
+msgid "%(size)d byte"
+msgid_plural "%(size)d bytes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:838
+#, python-format
+msgid "%s KB"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:840
+#, python-format
+msgid "%s MB"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:842
+#, python-format
+msgid "%s GB"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:844
+#, python-format
+msgid "%s TB"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\template\defaultfilters.py:846
+#, python-format
+msgid "%s PB"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:65
+msgid "p.m."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:66
+msgid "a.m."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:71
+msgid "PM"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:72
+msgid "AM"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:149
+msgid "midnight"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dateformat.py:151
+msgid "noon"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:6
+msgid "Monday"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:6
+msgid "Tuesday"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:6
+msgid "Wednesday"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:6
+msgid "Thursday"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:6
+msgid "Friday"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:7
+msgid "Saturday"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:7
+msgid "Sunday"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:10
+msgid "Mon"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:10
+msgid "Tue"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:10
+msgid "Wed"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:10
+msgid "Thu"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:10
+msgid "Fri"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:11
+msgid "Sat"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:11
+msgid "Sun"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:14
+msgid "January"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:14
+msgid "February"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:14
+msgid "March"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:14
+msgid "April"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:14
+msgid "May"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:14
+msgid "June"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:15
+msgid "July"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:15
+msgid "August"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:15
+msgid "September"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:15
+msgid "October"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:15
+msgid "November"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:16
+msgid "December"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:19
+msgid "jan"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:19
+msgid "feb"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:19
+msgid "mar"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:19
+msgid "apr"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:19
+msgid "may"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:19
+msgid "jun"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:20
+msgid "jul"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:20
+msgid "aug"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:20
+msgid "sep"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:20
+msgid "oct"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:20
+msgid "nov"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:20
+msgid "dec"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:23
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:24
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:25
+msgctxt "abbrev. month"
+msgid "March"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:26
+msgctxt "abbrev. month"
+msgid "April"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:27
+msgctxt "abbrev. month"
+msgid "May"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:28
+msgctxt "abbrev. month"
+msgid "June"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:29
+msgctxt "abbrev. month"
+msgid "July"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:30
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:31
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:32
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:33
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:34
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:37
+msgctxt "alt. month"
+msgid "January"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:38
+msgctxt "alt. month"
+msgid "February"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:39
+msgctxt "alt. month"
+msgid "March"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:40
+msgctxt "alt. month"
+msgid "April"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:41
+msgctxt "alt. month"
+msgid "May"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:42
+msgctxt "alt. month"
+msgid "June"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:43
+msgctxt "alt. month"
+msgid "July"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:44
+msgctxt "alt. month"
+msgid "August"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:45
+msgctxt "alt. month"
+msgid "September"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:46
+msgctxt "alt. month"
+msgid "October"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:47
+msgctxt "alt. month"
+msgid "November"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\dates.py:48
+msgctxt "alt. month"
+msgid "December"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\ipv6.py:8
+msgid "This is not a valid IPv6 address."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\text.py:70
+#, python-format
+msgctxt "String to return when truncating text"
+msgid "%(truncated_text)s…"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\text.py:236
+msgid "or"
+msgstr ""
+
+#. Translators: This string is used as a separator between list elements
+#: .\venv\Lib\site-packages\django\utils\text.py:255
+#: .\venv\Lib\site-packages\django\utils\timesince.py:83
+msgid ", "
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:9
+#, python-format
+msgid "%d year"
+msgid_plural "%d years"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:10
+#, python-format
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:11
+#: .\venv\Lib\site-packages\natural\date.py:258
+#, python-format
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:12
+#: .\venv\Lib\site-packages\natural\date.py:233
+#, python-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:13
+#: .\venv\Lib\site-packages\natural\date.py:214
+#, python-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\utils\timesince.py:14
+#: .\venv\Lib\site-packages\natural\date.py:194
+#, python-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:110
+msgid "Forbidden"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:111
+msgid "CSRF verification failed. Request aborted."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:115
+msgid ""
+"You are seeing this message because this HTTPS site requires a “Referer "
+"header” to be sent by your Web browser, but none was sent. This header is "
+"required for security reasons, to ensure that your browser is not being "
+"hijacked by third parties."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:120
+msgid ""
+"If you have configured your browser to disable “Referer” headers, please re-"
+"enable them, at least for this site, or for HTTPS connections, or for “same-"
+"origin” requests."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:124
+msgid ""
+"If you are using the <meta name=\"referrer\" content=\"no-referrer\"> tag or "
+"including the “Referrer-Policy: no-referrer” header, please remove them. The "
+"CSRF protection requires the “Referer” header to do strict referer checking. "
+"If you’re concerned about privacy, use alternatives like <a rel=\"noreferrer"
+"\" …> for links to third-party sites."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:132
+msgid ""
+"You are seeing this message because this site requires a CSRF cookie when "
+"submitting forms. This cookie is required for security reasons, to ensure "
+"that your browser is not being hijacked by third parties."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:137
+msgid ""
+"If you have configured your browser to disable cookies, please re-enable "
+"them, at least for this site, or for “same-origin” requests."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\csrf.py:142
+msgid "More information is available with DEBUG=True."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:41
+msgid "No year specified"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:61
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:111
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:208
+msgid "Date out of range"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:90
+msgid "No month specified"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:142
+msgid "No day specified"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:188
+msgid "No week specified"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:338
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:367
+#, python-format
+msgid "No %(verbose_name_plural)s available"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:589
+#, python-format
+msgid ""
+"Future %(verbose_name_plural)s not available because %(class_name)s."
+"allow_future is False."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\dates.py:623
+#, python-format
+msgid "Invalid date string “%(datestr)s” given format “%(format)s”"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\detail.py:54
+#, python-format
+msgid "No %(verbose_name)s found matching the query"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\list.py:67
+msgid "Page is not “last”, nor can it be converted to an int."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\list.py:72
+#, python-format
+msgid "Invalid page (%(page_number)s): %(message)s"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\generic\list.py:154
+#, python-format
+msgid "Empty list and “%(class_name)s.allow_empty” is False."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\static.py:40
+msgid "Directory indexes are not allowed here."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\static.py:42
+#, python-format
+msgid "“%(path)s” does not exist"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\static.py:80
+#, python-format
+msgid "Index of %(directory)s"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:7
+msgid "Django: the Web framework for perfectionists with deadlines."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:346
+#, python-format
+msgid ""
+"View <a href=\"https://docs.djangoproject.com/en/%(version)s/releases/\" "
+"target=\"_blank\" rel=\"noopener\">release notes</a> for Django %(version)s"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:368
+msgid "The install worked successfully! Congratulations!"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:369
+#, python-format
+msgid ""
+"You are seeing this page because <a href=\"https://docs.djangoproject.com/en/"
+"%(version)s/ref/settings/#debug\" target=\"_blank\" rel=\"noopener"
+"\">DEBUG=True</a> is in your settings file and you have not configured any "
+"URLs."
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:384
+msgid "Django Documentation"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:385
+msgid "Topics, references, &amp; how-to’s"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:396
+msgid "Tutorial: A Polling App"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:397
+msgid "Get started with Django"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:408
+msgid "Django Community"
+msgstr ""
+
+#: .\venv\Lib\site-packages\django\views\templates\default_urlconf.html:409
+msgid "Connect, get help, or contribute"
+msgstr ""
+
+#: .\venv\Lib\site-packages\httplib2\__init__.py:368
+#, python-format
+msgid "Content purported to be compressed with %s but failed to decompress."
+msgstr ""
+
+#: .\venv\Lib\site-packages\httplib2\__init__.py:532
+#, python-format
+msgid "Unsupported value for qop: %s."
+msgstr ""
+
+#: .\venv\Lib\site-packages\httplib2\__init__.py:536
+#: .\venv\Lib\site-packages\httplib2\__init__.py:614
+#, python-format
+msgid "Unsupported value for algorithm: %s."
+msgstr ""
+
+#: .\venv\Lib\site-packages\httplib2\__init__.py:609
+msgid "The challenge doesn't contain a server nonce, or this one is empty."
+msgstr ""
+
+#: .\venv\Lib\site-packages\httplib2\__init__.py:619
+#, python-format
+msgid "Unsupported value for pw-algorithm: %s."
+msgstr ""
+
+#: .\venv\Lib\site-packages\httplib2\__init__.py:1448
+msgid "Redirected but the response is missing a Location: header."
+msgstr ""
+
+#: .\venv\Lib\site-packages\kombu\transport\qpid.py:1310
+#, python-format
+msgid "Attempting to connect to qpid with SASL mechanism %s"
+msgstr ""
+
+#: .\venv\Lib\site-packages\kombu\transport\qpid.py:1315
+#, python-format
+msgid "Connected to qpid with SASL mechanism %s"
+msgstr ""
+
+#: .\venv\Lib\site-packages\kombu\transport\qpid.py:1333
+#, python-format
+msgid "Unable to connect to qpid with SASL mechanism %s"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\bank.py:76
+msgid "Invalid BBAN, country unknown"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\bank.py:81
+msgid "Invalid BBAN, number does not match specification"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\bank.py:111
+msgid "Invalid IBAN, country unknown"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\bank.py:116
+msgid "Invalid IBAN, digits check failed"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:63
+msgid "Andorra"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:65
+msgid "United Arab Emirates"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:67
+msgid "Albania"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:69
+msgid "Austria"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:71
+msgid "Republic of Azerbaijan"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:73
+msgid "Bosnia and Herzegovina"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:75
+msgid "Belgium"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:77
+msgid "Bulgaria"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:79
+msgid "Bahrain (Kingdom of)"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:81
+msgid "Brazil"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:83
+msgid "Switzerland"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:85
+msgid "Costa Rica"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:87
+msgid "Cyprus"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:89
+msgid "Czech Republic"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:91
+msgid "Germany"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:93
+msgid "Denmark"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:95
+msgid "Denmark (Faroe Islands"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:97
+msgid "Denmark (Greenland)"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:99
+msgid "Dominican Republic"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:101
+msgid "Estonia"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:103
+msgid "Spain"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:105
+msgid "Finland"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:107
+msgid "France"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:109
+msgid "United Kingdom"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:111
+msgid "Georgia"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:113
+msgid "Gibraltar"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:115
+msgid "Greece"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:117
+msgid "Guatemala"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:119
+msgid "Croatia"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:121
+msgid "Hungary"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:123
+msgid "Ireland"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:125
+msgid "Israel"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:127
+msgid "Iceland"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:129
+msgid "Italy"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:131
+msgid "Kuwait"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:133
+msgid "Kazakhstan"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:135
+msgid "Lebanon"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:137
+msgid "Liechtenstein (Principality of)"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:139
+msgid "Lithuania"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:141
+msgid "Luxembourg"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:143
+msgid "Latvia"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:145
+msgid "Monaco"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:147
+msgid "Republic of Moldova"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:149
+msgid "Montenegro"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:151
+msgid "Macedonia, Former Yugoslav Republic of"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:153
+msgid "Mauritania"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:155
+msgid "Malta"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:157
+msgid "Mauritius"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:159
+msgid "The Netherlands"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:161
+msgid "Norway"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:163
+msgid "Pakistan"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:165
+msgid "Poland"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:167
+msgid "Palestine, State of"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:169
+msgid "Portugal"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:171
+msgid "Qatar"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:173
+msgid "Romania"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:175
+msgid "Serbia"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:177
+msgid "Saudi Arabia"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:179
+msgid "Sweden"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:181
+msgid "Slovenia"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:183
+msgid "Slovak Republic"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:185
+msgid "San Marino"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:187
+msgid "Tunisia"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:189
+msgid "Turkey"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:191
+msgid "Virgin Islands, British"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:205
+#: .\venv\Lib\site-packages\natural\constant.py:209
+#: .\venv\Lib\site-packages\natural\constant.py:210
+#: .\venv\Lib\site-packages\natural\constant.py:211
+#: .\venv\Lib\site-packages\natural\constant.py:212
+#: .\venv\Lib\site-packages\natural\constant.py:213
+#: .\venv\Lib\site-packages\natural\constant.py:214
+msgid "th"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:206
+msgid "st"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:207
+msgid "nd"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:208
+msgid "rd"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:217
+msgid "thousand"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:218
+msgid "million"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:219
+msgid "billion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:220
+msgid "trillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:221
+msgid "quadrillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:222
+msgid "quintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:223
+msgid "sextillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:224
+msgid "septillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:225
+msgid "octillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:226
+msgid "nonillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:227
+msgid "decillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:228
+msgid "undecillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:229
+msgid "duodecillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:230
+msgid "tredecillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:231
+msgid "quattuordecillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:232
+msgid "quindecillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:233
+msgid "sexdecillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:234
+msgid "septendecillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:235
+msgid "octodec"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:236
+msgid "novemdecillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:237
+msgid "vigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:238
+msgid "unvigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:239
+msgid "duovigintil"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:240
+msgid "tresvigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:241
+msgid "quattuorvigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:242
+msgid "quinquavigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:243
+msgid "sesvigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:244
+msgid "septemvigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:245
+msgid "octovigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:246
+msgid "novemvigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:247
+msgid "trigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:248
+msgid "untrigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:249
+msgid "duotrigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:250
+msgid "trestrigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:251
+msgid "quattuortrigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:252
+msgid "quinquatrigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:253
+msgid "sestrigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:254
+msgid "septentrigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:255
+msgid "octotrigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:256
+msgid "novemtrigintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:257
+msgid "quadragintillion"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:303
+msgid "Amsterdam"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:304
+msgid "ä"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:305
+msgid "Baltimore"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:306
+msgid "Casablanca"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:307
+msgid "Danmark"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:308
+msgid "Edison"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:309
+msgid "Florida"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:310
+msgid "Gallipoli"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:311
+msgid "Havanna"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:312
+msgid "Italia"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:313
+msgid "Jerusalem"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:314
+msgid "Kilogramme"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:315
+msgid "Liverpool"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:316
+msgid "Madagaskar"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:317
+msgid "New York"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:318
+msgid "ñ"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:319
+msgid "Oslo"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:320
+msgid "ö"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:321
+msgid "Paris"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:322
+msgid "Québec"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:323
+msgid "Roma"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:324
+msgid "Santiago"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:325
+msgid "Tripoli"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:326
+msgid "Uppsala"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:327
+msgid "ü"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:328
+msgid "Valencia"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:329
+msgid "Washington"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:330
+msgid "Xantippe"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:331
+msgid "Yokohama"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:332
+msgid "Zürich"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:630
+msgid "ˈzɛroʊ"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:631
+msgid "ˈwʌn"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:632
+msgid "ˈtuː"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:633
+msgid "ˈtriː"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:634
+msgid "ˈfoʊ.ər"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:635
+msgid "ˈfaɪf"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:636
+msgid "ˈsɪks"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:637
+msgid "ˈsɛvɛn"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:638
+msgid "ˈeɪt"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:639
+msgid "ˈnaɪnər"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:640
+msgid "ælfɑ"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:641
+msgid "ˈbrɑːˈvo"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:642
+msgid "ˈtʃɑːli"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:643
+msgid "ˈdeltɑ "
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:644
+msgid "ˈeko"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:645
+msgid "ˈfɔkstrɔt"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:646
+msgid "ɡʌlf"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:647
+msgid "hoːˈtel"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:648
+msgid "ˈindiˑɑ"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:649
+msgid "ˈdʒuːliˑˈet"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:650
+msgid "ˈkiːlo"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:651
+msgid "ˈliːmɑ"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:652
+msgid "mɑik"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:653
+msgid "noˈvembə"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:654
+msgid "ˈɔskɑ"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:655
+msgid "pəˈpɑ"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:656
+msgid "keˈbek"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:657
+msgid "ˈroːmiˑo"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:658
+msgid "siˈerɑ"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:659
+msgid "ˈtænɡo"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:660
+msgid "ˈstɒp"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:661
+msgid "ˈjuːnifɔːm"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:662
+msgid "ˈviktɑ"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:663
+msgid "ˈwiski"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:664
+msgid "ˈeksˈrei"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:665
+msgid "ˈjænki"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\constant.py:666
+msgid "ˈzuːluː"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\data.py:139
+#, python-format
+msgid "%s/s"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:84
+#, python-format
+msgid "Format \"%s\" not supported"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:168
+#: .\venv\Lib\site-packages\natural\date.py:375
+msgid "just now"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:176
+#, python-format
+msgid "%d second"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:177
+#, python-format
+msgid "%d seconds"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:184
+msgid "a minute"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:195
+#, python-format
+msgid "%d minutes"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:203
+msgid "an hour"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:215
+#, python-format
+msgid "%d hours"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:222
+#: .\venv\Lib\site-packages\natural\date.py:303
+#: .\venv\Lib\site-packages\natural\date.py:377
+msgid "tomorrow"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:225
+#: .\venv\Lib\site-packages\natural\date.py:301
+#: .\venv\Lib\site-packages\natural\date.py:376
+msgid "yesterday"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:234
+#, python-format
+msgid "%d days"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:242
+#: .\venv\Lib\site-packages\natural\date.py:308
+#: .\venv\Lib\site-packages\natural\date.py:379
+msgid "next week"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:244
+#: .\venv\Lib\site-packages\natural\date.py:306
+#: .\venv\Lib\site-packages\natural\date.py:378
+msgid "last week"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:259
+#, python-format
+msgid "%d weeks"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:298
+msgid "today"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:369
+#, python-format
+msgid "%s ago"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:371
+#, python-format
+msgid "%s from now"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:444
+#, python-format
+msgid "%dw"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:446
+#, python-format
+msgid "%dd"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:448
+#, python-format
+msgid "%dh"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:450
+#, python-format
+msgid "%dm"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\date.py:452
+#, python-format
+msgid "%ds"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\phone.py:39
+msgid "Invalid telephone number"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\phone.py:93
+#, python-format
+msgid "Character \"%s\" (0x%02x) is not in the E.161 alphabet"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\phone.py:160
+msgid "Invaid International Mobile Station Equipment Identity"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\phone.py:208
+#: .\venv\Lib\site-packages\natural\phone.py:211
+#: .\venv\Lib\site-packages\natural\phone.py:215
+msgid "Invalid MEID, size mismatch"
+msgstr ""
+
+#: .\venv\Lib\site-packages\natural\phone.py:219
+msgid "Invalid MEID, input type invalid"
+msgstr ""

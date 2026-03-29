@@ -1,0 +1,464 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-17 18:08+0700\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n"
+"%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: .\texts\actions.py:25 .\texts\actions.py:39 .\texts\actions.py:53
+msgid "Access to this action is disable for this user!"
+msgstr "Данное действие недоступно для текущего пользователя!"
+
+#: .\texts\actions.py:155
+msgid "You have been login successfully!"
+msgstr "Вы успешно авторизованы!"
+
+#: .\texts\actions.py:157
+msgid "Login or password does not true!"
+msgstr "Неверный логин или пароль!"
+
+#: .\texts\actions.py:166
+msgid "You have been logout successfully!"
+msgstr "Вы успешно вышли из системы"
+
+#: .\texts\actions.py:187
+msgid "Text was updated correctly"
+msgstr "Текст обновлён успешно!"
+
+#: .\texts\actions.py:191 .\texts\actions.py:233
+msgid "Text was not updated correctly!!!"
+msgstr "Текст обновить не удалось!"
+
+#: .\texts\actions.py:204 .\texts\actions.py:280
+msgid "Text was deleted correctly"
+msgstr "Текст был успешно удалён"
+
+#: .\texts\actions.py:208 .\texts\actions.py:284
+msgid "Text was not deleted correctly!!!"
+msgstr "Текст удалить не удалось!"
+
+#: .\texts\actions.py:237
+msgid "Text id undefined!!!"
+msgstr "Не определено ID текста!"
+
+#: .\texts\actions.py:241
+msgid "Text was synchronised correctly"
+msgstr "Текст был успешно синхронизирован!"
+
+#: .\texts\actions.py:262
+msgid "Text part was updated correctly"
+msgstr "Часть текста была успешно обновлена"
+
+#: .\texts\actions.py:266
+msgid "Text part was not updated correctly!!!"
+msgstr "Часть текста обновить не удалось!"
+
+#: .\texts\actions.py:303
+msgid "Author was updated correctly"
+msgstr "Данные автора успешно обновлены"
+
+#: .\texts\actions.py:307
+msgid "Author was not updated correctly!!!"
+msgstr "Данные автора обновить не удалось!"
+
+#: .\texts\actions.py:320
+msgid "Author was deleted correctly"
+msgstr "Автор был успешно удалён"
+
+#: .\texts\actions.py:324
+msgid "Author was not deleted correctly!!!"
+msgstr "Автора удалить не удалось"
+
+#: .\texts\actions.py:342
+msgid "Book was updated correctly"
+msgstr "Книга была успешно обновлена"
+
+#: .\texts\actions.py:347
+msgid "Book was not updated correctly!!!"
+msgstr "Книгу обновить не удалось!"
+
+#: .\texts\actions.py:360
+msgid "Bool was deleted correctly"
+msgstr "Книга была успешно удалена!"
+
+#: .\texts\actions.py:364
+msgid "Book was not deleted correctly!!!"
+msgstr "Книгу удалить не удалось!"
+
+#: .\texts\actions.py:370
+msgid "Called action absents in the system!"
+msgstr "Вызваннаое действие отсутствует в системе!"
+
+#: .\texts\actions.py:397
+msgid "Action field is absent in the request! POST::"
+msgstr "Поле действия отсутствует в запросе! POST::"
+
+#: .\texts\actions.py:402
+msgid "Wrong request format!"
+msgstr "Не верный формат запроса!"
+
+#: .\texts\actions.py:417 .\texts\actions.py:446
+msgid "Attrs container is absent in the data!"
+msgstr "Пустой контейнер атрибутов!"
+
+#: .\texts\actions.py:421
+msgid "Book entity is absent in the data!"
+msgstr "Сущность книги отстутствует!"
+
+#: .\texts\actions.py:425
+msgid "Texts collection is absent in the data!"
+msgstr "Не найдена коллекция текстов!"
+
+#: .\texts\actions.py:431
+msgid "Book was not find in the system!"
+msgstr "Книга в системе не найдена!"
+
+#: .\texts\actions.py:439
+msgid "Book text list updated successfully!"
+msgstr "Оглавление успешно обновлено!"
+
+#: .\texts\actions.py:457
+msgid "Wrong entity type!"
+msgstr "Неверный тип источника текста!"
+
+#: .\texts\apps.py:88
+msgid "Login"
+msgstr "Войти"
+
+#: .\texts\apps.py:89
+msgid "Logout"
+msgstr "Выйти"
+
+#: .\texts\apps.py:90
+msgid "Username or email"
+msgstr "Имя пользователя или email"
+
+#: .\texts\apps.py:91
+msgid "Email"
+msgstr "Email"
+
+#: .\texts\apps.py:92
+msgid "Password"
+msgstr "Пароль"
+
+#: .\texts\apps.py:93
+msgid "Send"
+msgstr "Отправить"
+
+#: .\texts\apps.py:94
+msgid "Insert registration data:"
+msgstr "Введите регистрационные данные"
+
+#: .\texts\apps.py:95
+msgid "No"
+msgstr "Нет"
+
+#: .\texts\apps.py:96
+msgid "Yes"
+msgstr "Да"
+
+#: .\texts\apps.py:97
+msgid "Read"
+msgstr "Читать"
+
+#: .\texts\apps.py:98
+msgid "Do you really want to logout?"
+msgstr "Вы действительно хотите выйти?"
+
+#: .\texts\apps.py:99
+msgid "Alias"
+msgstr "Псевдоним"
+
+#: .\texts\apps.py:100
+msgid "Title"
+msgstr "Титл"
+
+#: .\texts\apps.py:101
+msgid "ID"
+msgstr "ID"
+
+#: .\texts\apps.py:102
+msgid "Edt text"
+msgstr "Изменить текст"
+
+#: .\texts\apps.py:103
+msgid "Description"
+msgstr "Описание"
+
+#: .\texts\apps.py:104
+msgid "Order"
+msgstr "Порядок"
+
+#: .\texts\apps.py:105
+msgid "Source"
+msgstr "Источник"
+
+#: .\texts\apps.py:106
+msgid "Cover"
+msgstr "Обложка"
+
+#: .\texts\apps.py:107 .\texts\templates\texts\text.html:40
+msgid "Author"
+msgstr "Автор"
+
+#: .\texts\apps.py:108 .\texts\templates\texts\base.html:43
+msgid "Authors"
+msgstr "Авторы"
+
+#: .\texts\apps.py:109
+msgid "Create text"
+msgstr "Создать текст"
+
+#: .\texts\apps.py:110
+msgid "Create author"
+msgstr "Создать автора"
+
+#: .\texts\apps.py:111
+msgid "Edt author"
+msgstr "Изменить данные автора"
+
+#: .\texts\apps.py:112
+msgid "User of author"
+msgstr "Пользователь"
+
+#: .\texts\apps.py:113
+msgid "First name"
+msgstr "Имя"
+
+#: .\texts\apps.py:114
+msgid "Middle name"
+msgstr "Отчество"
+
+#: .\texts\apps.py:115
+msgid "Last name"
+msgstr "Фамилия"
+
+#: .\texts\apps.py:116
+msgid "Photo"
+msgstr "Фото"
+
+#: .\texts\apps.py:117 .\texts\templates\texts\author.html:15
+msgid "About"
+msgstr "Информация"
+
+#: .\texts\apps.py:118
+msgid "Do you really want to delete text \"%n\" ?"
+msgstr "Вы действительно хотите удалить текст \"%n\" ?"
+
+#: .\texts\apps.py:119
+msgid "Do you really want to delete author - %n ?"
+msgstr "Вы действительно хотите удалить автора - %n ?"
+
+#: .\texts\apps.py:120
+msgid "Do you really want to delete book \"%n\" ?"
+msgstr "Вы действительно хотите удалить книгу \"%n\" ?"
+
+#: .\texts\apps.py:121
+msgid "Do you really want to delete text part \"%n\" ?"
+msgstr "Вы действительно хотите удалить часть текста \"%n\" ?"
+
+#: .\texts\apps.py:122
+msgid "Add text"
+msgstr "Добавить текст"
+
+#: .\texts\apps.py:123
+msgid "Content"
+msgstr "Контент"
+
+#: .\texts\apps.py:124
+msgid "Edt text part"
+msgstr "Изменить часть текста"
+
+#: .\texts\apps.py:125
+msgid "Picture"
+msgstr "Картинка"
+
+#: .\texts\apps.py:126
+msgid "in progress"
+msgstr "Не окончен"
+
+#: .\texts\apps.py:127
+msgid "Type"
+msgstr "Тип"
+
+#: .\texts\apps.py:128
+msgid "Субтитл"
+msgstr "Титл"
+
+#: .\texts\apps.py:129
+msgid "Name"
+msgstr "Имя"
+
+#: .\texts\apps.py:130
+msgid "Video"
+msgstr "Видео"
+
+#: .\texts\apps.py:131
+msgid "Download epub"
+msgstr "Скачать EPUB"
+
+#: .\texts\apps.py:132
+msgid "Your download link:"
+msgstr "Ваша ссылка для скачивания"
+
+#: .\texts\models.py:172 .\texts\structure.py:186
+msgid "details"
+msgstr "Подробно"
+
+#: .\texts\templates\texts\author.html:40
+#: .\texts\templates\texts\authors.html:45
+msgid "Authors books"
+msgstr "Книги"
+
+#: .\texts\templates\texts\author.html:42
+#: .\texts\templates\texts\authors.html:42
+msgid "Authors texts"
+msgstr "Тексты"
+
+#: .\texts\templates\texts\authors.html:5
+#: .\texts\templates\texts\authors.html:7
+#: .\texts\templates\texts\authors.html:13
+msgid "The authors list"
+msgstr "Список авторов"
+
+#: .\texts\templates\texts\authors.html:39
+#: .\texts\templates\texts\books.html:58
+msgid "Info"
+msgstr "Info"
+
+#: .\texts\templates\texts\base.html:37
+msgid "Home"
+msgstr "Главная"
+
+#: .\texts\templates\texts\base.html:40
+msgid "Books"
+msgstr "Книги"
+
+#: .\texts\templates\texts\base.html:46
+msgid "search"
+msgstr "Поиск"
+
+#: .\texts\templates\texts\base.html:46
+msgid "to seek"
+msgstr "Искать"
+
+#: .\texts\templates\texts\book.html:47 .\texts\templates\texts\books.html:60
+msgid "To read"
+msgstr "Читать"
+
+#: .\texts\templates\texts\book.html:53
+#: .\texts\templates\texts\text_in_book.html:5
+msgid "Book contents"
+msgstr "Содержание книги"
+
+#: .\texts\templates\texts\books.html:6 .\texts\templates\texts\books.html:13
+#: .\texts\templates\texts\books.html:21
+msgid "The books list"
+msgstr "Список книг"
+
+#: .\texts\templates\texts\books.html:9 .\texts\templates\texts\books.html:15
+#: .\texts\templates\texts\books.html:24
+msgid "The books of"
+msgstr "Книги | "
+
+#: .\texts\templates\texts\main.html:46
+msgid "Go to book"
+msgstr "Перейти в книгу"
+
+#: .\texts\templates\texts\main.html:59
+msgid "Stared texts"
+msgstr "Избранное"
+
+#: .\texts\templates\texts\main.html:90
+msgid "Latest texts"
+msgstr "Последние публикации"
+
+#: .\texts\templates\texts\r_author.html:32
+msgid "To the main page"
+msgstr "На главную"
+
+#: .\texts\templates\texts\search.html:6
+msgid "Search result for:"
+msgstr "Результаты поиска для:"
+
+#: .\texts\templates\texts\text.html:33
+msgid "From_the_books:"
+msgstr "Из книги"
+
+#: .\texts\templates\texts\text.html:47 .\texts\templates\texts\texts.html:63
+msgid "Text in the process of writing"
+msgstr "Текст находится в процессе написания"
+
+#: .\texts\templates\texts\text.html:55
+#: .\texts\templates\texts\text_in_book.html:84
+#: .\texts\templates\texts\texts.html:55
+msgid "Stared text"
+msgstr "Текст в избранном"
+
+#: .\texts\templates\texts\text.html:98
+msgid "Text contents"
+msgstr "Содержание текста"
+
+#: .\texts\templates\texts\text.html:114
+#: .\texts\templates\texts\text_in_book.html:48
+msgid "Previous text part"
+msgstr "Предыдущая часть текста"
+
+#: .\texts\templates\texts\text.html:121
+#: .\texts\templates\texts\text_in_book.html:55
+msgid "Text author page"
+msgstr "Страница автора"
+
+#: .\texts\templates\texts\text.html:129
+#: .\texts\templates\texts\text_in_book.html:69
+msgid "Next text part"
+msgstr "Следующая страница текста"
+
+#: .\texts\templates\texts\text.html:137
+msgid "Stared text part"
+msgstr "Часть текста в избранном"
+
+#: .\texts\templates\texts\text_in_book.html:32
+msgid "From the book:"
+msgstr "Из книги"
+
+#: .\texts\templates\texts\text_in_book.html:36
+msgid "Author:"
+msgstr "Авторы"
+
+#: .\texts\templates\texts\text_in_book.html:41
+msgid "Previous text in the book"
+msgstr "Предыдущий текст в книге"
+
+#: .\texts\templates\texts\text_in_book.html:63
+msgid "To books contents:"
+msgstr "К содержанию книги"
+
+#: .\texts\templates\texts\text_in_book.html:76
+msgid "Next text in the book"
+msgstr "Следующий текст в книге"
+
+#: .\texts\templates\texts\texts.html:6 .\texts\templates\texts\texts.html:13
+#: .\texts\templates\texts\texts.html:23
+msgid "the_last_texts_list"
+msgstr "Недавние публикации"
+
+#: .\texts\templates\texts\texts.html:9 .\texts\templates\texts\texts.html:15
+#: .\texts\templates\texts\texts.html:25
+msgid "the_texts_of"
+msgstr "Тексты | "

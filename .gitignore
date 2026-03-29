@@ -1,0 +1,24 @@
+# Folders
+.idea/
+__pycache__/
+SSS-sertificates/
+soft/
+venv/
+.venv/
+.vscode/
+redfishbay/media/
+redfishbay/runtime/
+
+# Files
+.env
+redfishbay/keys/*.json
+db.sqlite3
+ebooklib.pdf
+FDE26F457289043D44BAF834CF21F4AB.txt
+nginx_conf_redfishbay.txt
+pgadmin4.db
+python
+redfish
+redfishbay.code-workspace
+run_redfisbay_server.bat
+

@@ -1,0 +1,134 @@
+{% extends "texts/texts.html" %}
+{% load static %}
+{% load i18n %}
+{% block metatags %}
+        <meta name="description" content="{{ TEXTS_CONFIG.base_description }}">
+        <meta name="keywords" content="{{ TEXTS_CONFIG.base_keywords }}">
+        <title>{% trans TEXTS_CONFIG.base_title %}</title>
+        <meta property="og:title" content="{% trans TEXTS_CONFIG.base_title %}">
+        <meta property="og:description" content="{{ TEXTS_CONFIG.base_description }}">
+        <meta property="og:keywords" content="{{ TEXTS_CONFIG.base_keywords }}">
+        <meta property="og:url" content="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+        {% if main_text and main_text.image_object %}
+        <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}/media/{{ main_text.image_object.image}}">
+        {% endif %}
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="{% trans TEXTS_CONFIG.site_name %}">
+        <meta property="og:locale" content="en_US">
+{% endblock %}
+{% block content %}
+    <H1 class="main-page-header page-header m-0 m-md-3">
+        {{ TEXTS_CONFIG.site_name }}
+    </H1>
+    <div class="row">
+        <div class="col-xl-7 col-md-6 col-sm-12">
+            {% if main_text %}
+            <div class="d-block m-0 m-md-3">
+                <div class="widget-header">
+                    <a href="{{ main_text.link | safe }}">
+                        <H2 class="main-widget_header">
+                            {{ main_text.title | safe }} | {{ main_text.part_title  | safe }}
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                 class="bi bi-arrow-right" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                      d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+                            </svg>
+                        </H2>
+                    </a>
+                </div>
+            </div>
+            <div class="d-block m-0 m-md-3">
+                <div class="maine-text-image float-xl-left float-lg-none mb-3 mr-3">
+                    {% if main_text.image_object is None %}
+                        <svg class="bd-placeholder-img card-img-top" width="200" height="300"
+                             xmlns="http://www.w3.org/2000/svg"
+                             aria-label="Placeholder: Изображение" preserveAspectRatio="xMidYMid slice" role="img"
+                             focusable="false">
+                            <title>Placeholder</title>
+                            <rect width="100%" height="100%" fill="#868e96"></rect>
+                            <text x="5%" y="30%" fill="#dee2e6" dy="1em">{{ book.title }}</text>
+                        </svg>
+                    {% else %}
+                        <image-viewer :type="1" :adaptive="1"
+                                      image_class="img-thumbnail img-red-fish extendable"
+                                      :image="{{ main_text.image_object.img_to_json | safe }}"></image-viewer>
+                    {% endif %}
+                </div>
+                <article class="current-main-text">
+                    {{ main_text.text | safe }}
+                </article>
+            </div>
+            <a trole="button" href="{{ main_text.link | safe }}" class="btn btn-outline-secondary">
+                {% trans "Go to book" %}
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                     class="bi bi-arrow-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                          d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+                </svg>
+            </a>
+            {% endif %}
+        </div>
+        <div class="col-xl-5 col-md-6 col-sm-12">
+            <div class="stared-cont widget-list-cont w-100">
+                <div class="d-block m-0 m-md-3">
+                    <div class="widget-list-header">
+                        <H2 class="book-list-header page-header">
+                            {% trans "Stared texts" %}
+                        </H2>
+                    </div>
+                </div>
+                <div class="texts-list d-flex flex-wrap m-0 m-md-3">
+                    {% for widget in stared %}
+                        <a href="{{ widget.link | safe }}">
+                            <div class="text-widget d-flex flex-wrap mb-4">
+                                {% if widget.image != '' %}
+                                    <div class="img-cont mb-2">
+                                        <img src="/media/{{ widget.image }}" alt=""
+                                             class="card-img-top text_image text_image_in_list"/>
+                                    </div>
+                                {% endif %}
+                                <div class="widget-texts-cont pl-2">
+                                    <div class="widget-title">
+                                        <h3>{{ widget.part_title | safe }}</h3>
+                                    </div>
+                                    <small>{{ widget.preview_text | safe }}...</small>
+                                </div>
+                            </div>
+                        </a>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="latest-cont widget-list-cont w-100">
+        <div class="d-block m-0 m-md-3">
+            <div class="widget-list-header">
+                <H2 class="book-list-header page-header">
+                    {% trans "Latest texts" %}
+                </H2>
+            </div>
+        </div>
+        <div class="texts-list d-flex flex-wrap m-0 m-md-3">
+            {% for widget in latest %}
+                <a href="{{ widget.link | safe }}">
+                    <div class="text-widget d-flex flex-wrap mb-4">
+                        {% if widget.image != '' %}
+                            <div class="img-cont mb-2">
+                                <img src="/media/{{ widget.image }}" alt=""
+                                     class="card-img-top text_image text_image_in_list"/>
+                            </div>
+                        {% endif %}
+                        <div class="widget-texts-cont pl-2">
+                            <div class="widget-title">
+                                <h3>{{ widget.part_title | safe }}</h3>
+                            </div>
+                            <small>{{ widget.preview_text | safe }}...</small>
+                        </div>
+                    </div>
+                </a>
+            {% endfor %}
+        </div>
+    </div>
+{% endblock %}
+{% block page_data_js_vars %}
+{% endblock %}

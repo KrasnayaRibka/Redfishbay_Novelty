@@ -1,0 +1,104 @@
+{% extends "texts/base.html" %}
+{% load static %}
+{% load i18n %}
+{% block metatags %}
+    {% if book.description %}
+        <meta name="description" content="{{ book.description|striptags }}">
+        <meta property="og:description" content="{{ book.description|striptags }}">
+    {% else %}
+        <meta name="description" content="{{ TEXTS_CONFIG.base_description }}">
+        <meta property="og:description" content="{{ TEXTS_CONFIG.base_description }}">
+    {% endif %}
+    {% if book.keywords %}
+        <meta name="keywords" content="{{ book.keywords }}">
+        <meta property="og:keywords" content="{{ book.keywords }}">
+    {% else %}
+        <meta name="keywords" content="{{ TEXTS_CONFIG.base_keywords }}">
+        <meta property="og:keywords" content="{{ TEXTS_CONFIG.base_keywords }}">
+    {% endif %}
+    <meta property="og:title" content="{{ book.title | safe }}">
+    <meta property="og:url" content="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+    {% if book.image %}
+        <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}/media/{{ book.image.image }}">
+    {% endif %}
+    <title>{{ book.title | safe }}</title>
+    <meta property="og:title" content="{{ book.title | safe }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{% trans TEXTS_CONFIG.site_name %}">
+    <meta property="og:locale" content="en_US">
+Пересобери и перезагрузи контейнер{% endblock %}
+{% block content %}
+    <H1 class="book-list-header page-header m-0 m-md-3">
+        {{ book.title }}
+    </H1>
+    <div class="authors-names m-0 m-md-3">
+        {% for author in book.authors_list %}
+            <div class="author-name">
+                <a href="/author/{{ author.alias }}">{{ author.first_name }} {{ author.last_name }}</a>
+            </div>
+        {% endfor %}
+    </div>
+    <div class="book-container d-flex flex-wrap m-0 m-md-3">
+        <div class="book-image mb-3 mr-3">
+            {% if book.image is None %}
+                <svg class="bd-placeholder-img card-img-top" width="200" height="300" xmlns="http://www.w3.org/2000/svg"
+                     aria-label="Placeholder: Изображение" preserveAspectRatio="xMidYMid slice" role="img"
+                     focusable="false">
+                    <title>Placeholder</title>
+                    <rect width="100%" height="100%" fill="#868e96"></rect>
+                    <text x="5%" y="30%" fill="#dee2e6" dy="1em">{{ book.title }}</text>
+                </svg>
+            {% else %}
+                <image-viewer :type="1" :adaptive="1"
+                                  image_class="img-thumbnail img-red-fish extendable"
+                                  :image="{{ book.image.img_to_json | safe }}"></image-viewer>
+            {% endif %}
+        </div>
+        <div class="book-content mb-3 mr-3">
+            <div class="d-flex">
+                <a href="/book/{{ book.alias }}/{{ book.first_text.alias }}/1" type="button"
+                   class="btn btn-sm btn-outline-secondary mr-1">{% trans "To read" %}</a>
+                &nbsp;<download-interface type="Book" v-bind:user="user"
+                        v-bind:entity="{{ book.min_data }}"></download-interface>&nbsp;
+                <book-edit-interface v-bind:mod="2" v-bind:user="user"
+                                     v-bind:book="{{ book.min_data }}"></book-edit-interface>
+            </div>
+            <h4 class="mt-2 contents-header">{% trans "Book contents" %}</h4>
+
+            <ul class="book-content-list list-group">
+                {% if not user.is_staff %}
+                    {% for text in book.texts_list %}
+                        <a class="list-group-item list-group-item-action" data-alias="{{ text.alias }}"
+                           href="/book/{{ book.alias }}/{{ text.alias }}/1">
+                            {{ text.title | safe }}
+                            {% if book.authors_count > 1 %}
+                                &nbsp;|&nbsp;{{ text.author.first_name }} {{ text.author.last_name }}
+                            {% endif %}
+                        </a>
+                    {% endfor %}
+                    </ul>
+                {% else %}
+                    <text-list-interface v-bind:mod="1" v-bind:texts="{{ book.json_text_list }}"
+                                         v-bind:book="{{ book.min_data }}"
+                                         v-bind:all_texts="{{ book.json_available_texts_list }}"></text-list-interface>
+                {% endif %}
+        </div>
+        {% if book.about %}
+            <div class="about-cont">
+                {{ book.about | safe }}
+            </div>
+            </div>
+        {% endif %}
+{% endblock %}
+{% block page_data_js_vars %}
+    <script type="text/javascript">
+        redFish.pageData.bookData =
+        {{ book.to_json | safe }};
+        redFish.pageData.bookData.authors = {{ book.json_author_list | safe }};
+         {% if book.image %}
+            redFish.pageData.bookData.image_link = "/media/{{ book.image.image }}";
+        {% else %}
+            redFish.pageData.bookData.image_link = '';
+        {% endif %}
+    </script>
+{% endblock %}

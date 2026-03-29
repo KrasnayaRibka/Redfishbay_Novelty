@@ -1,0 +1,107 @@
+{% load static %}
+{% load i18n %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block metatags %}
+        <meta name="description" content="{{ TEXTS_CONFIG.base_description }}">
+        <meta name="keywords" content="{{ TEXTS_CONFIG.base_keywords }}">
+        <title>{% trans TEXTS_CONFIG.base_title %}</title>
+    {% endblock %}
+    <link rel="stylesheet" href="{% static 'depends/jquery-ui/jquery-ui.min.css' %}">
+    <link rel="stylesheet" href="{% static 'depends/bootstrap4/css/bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'depends/quill/quill.core.css' %}">
+    <link rel="stylesheet" href="{% static 'depends/quill/quill.snow.css' %}">
+    <link rel="stylesheet" href="{% static 'depends/quill/quill.bubble.css' %}">
+    <link rel="icon" type="image/svg" sizes="32x32" href="{% static 'img/favicon.svg' %}">
+    <!-- Redfish css -->
+    <link rel="stylesheet" href="{% static TEXTS_CONFIG.css_link %}">
+</head>
+<body class="redfisbay-body">
+<div id="app_container" class="container-fluid redfisbay">
+    {% block navbar %}
+    <nav class="navbar navbar-expand-lg navbar-dark bg-redfisbay fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" title="Red Fish Bay" href="{% url 'index' %}"><img
+                    src="{% static 'img/logo_red_fish.svg' %}"
+                    alt="RedFishBay"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 mr-3">
+                    <li class="nav-item {% if pageType == 'main' %}active{% endif %}">
+                        <a class="nav-link" aria-current="page" href="{% url 'index' %}">{% trans "Home" %}</a>
+                    </li>
+                    <li class="nav-item {% if pageType == 'books' %}active{% endif %}">
+                        <a class="nav-link" href="{% url 'books' %}">{% trans 'Books' %}</a>
+                    </li>
+                    <li class="nav-item {% if pageType == 'authors' or pageType == 'author' %}active{% endif %}">
+                        <a class="nav-link" href="{% url 'authors' %}">{% trans 'Authors' %}</a>
+                    </li>
+                </ul>
+                <search-form placeholder="{% trans "search" %}" btn_title="{% trans "to seek" %}"></search-form>
+                <user-block v-bind:lar="lar" v-bind:user="user"></user-block>
+            </div>
+        </div>
+    </nav>
+    {% endblock %}
+    <form action="">{% csrf_token %}</form>
+    {% block content_container %}
+    <div class="content top-space">
+        {% block content %}{% endblock %}
+    </div>
+    {% endblock %}
+    <modal-window v-bind:mw_content="mw_content"></modal-window>
+</div>
+{% block footer %}
+<div class="footer bg-redfisbay p-4">
+    <div class="copyright float-right"><a href="https://www.facebook.com/krasnaya.ribka/">(c) VaksStudio</a></div>
+</div>
+{% endblock %}
+<script type="text/javascript" src="{% static 'depends/jquery-3.6.0.min.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/js.cookie.min.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/jquery-ui/jquery-ui.min.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/underscore-min.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/quill/quill.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/vue.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/vue-quill-editor.js' %}"></script>
+<script src="{% static 'depends/vue-single-select.js' %}"></script>
+<script type="text/javascript" src="{% static 'depends/axios.min.js' %}"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-b5kHyXgcpbZJO/tY9Ul7kGkf1S0CWuKcCD38l8YkeH8z8QjE0GmW1gYU5S9FOnJ0"
+        crossorigin="anonymous"></script>
+<!-- <script type="text/javascript" src="{% static 'depends/bootstrap4/js/bootstrap.bundle.js' %}"></script> -->
+<!-- Redfish js app -->
+<script type="text/javascript" src="{% static TEXTS_CONFIG.js_app_link %}"></script>
+<script type="text/javascript">
+    redFish.config = {{ TEXTS_CONFIG_JS | safe }};
+    redFish.dict = {{ JS_TRANSLATION | safe }};
+    redFish.currentUser = {{ CURRENT_USER_JS | safe }};
+    redFish.lastActionResult = {{ ar | safe }};
+    redFish.pageData.pageType = "{{ pageType | safe }}";
+</script>
+{% block page_data_js_vars %}{% endblock %}
+<script type="text/javascript">
+    redFish.startApplication();
+</script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ERV5BPQFQN"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-ERV5BPQFQN');
+</script>
+</body>
+</html>
