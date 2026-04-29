@@ -1,8 +1,94 @@
-# Redfish Bay Novelty
+# Redfishbay — Digital Library Platform
 
-A **Django 3.2** web application for publishing texts and books. Suited for real-time novels. In production it usually runs in **Docker** with **Gunicorn**; data is stored in **PostgreSQL**.
+Live: https://redfishbay.net/
 
-Live site running on this stack: [https://redfishbay.net/](https://redfishbay.net/)
+Production web application for browsing, reading, and downloading books in EPUB format.
+
+Designed, built, and operated by a single engineer.
+
+---
+
+## 🚀 What This Is
+
+Redfishbay is an online library system that allows users to:
+
+- browse a collection of books
+- read content directly in the browser
+- download books in EPUB format
+
+The system is currently running in production and actively evolving.
+
+---
+
+## 📊 Production Context
+
+- Live production system
+- Full ownership (backend, frontend, infrastructure)
+- Independently developed and maintained
+
+---
+
+## 🧠 Why It Exists
+
+The project was built as a real-world system to explore:
+
+- full product development by a single engineer
+- long-term system evolution
+- architecture decisions under real constraints
+
+It is not a demo — it is an actively running system.
+
+---
+
+## 🏗 Architecture
+
+- Backend: Django (или уточни)
+- Frontend: Vue.js
+- Database: (добавь)
+- Infrastructure: Docker, Nginx, Linux
+
+System characteristics:
+
+- server-rendered + API-driven components (если применимо)
+- clear separation between layers
+- production-oriented deployment
+
+---
+
+## ⚠️ Engineering Challenges
+
+- Designing a complete system as a solo engineer
+- Handling file storage and delivery (EPUB)
+- Maintaining performance for content-heavy operations
+- Structuring the system for future extensibility
+
+---
+
+## 🔑 Key Design Decisions
+
+### Controlled access model
+The system is not fully open — access is intentionally limited, simplifying moderation and system control.
+
+### Simplicity over premature scaling
+Architecture is designed to evolve gradually instead of over-engineering early.
+
+### Full ownership approach
+The system is structured to be maintainable by a single engineer while still supporting growth.
+
+---
+
+## ⚖️ Trade-offs
+
+- Limited public access reduces immediate scalability of the product
+- Full ownership increases responsibility but improves consistency
+- Simpler architecture today in exchange for flexibility tomorrow
+
+---
+
+## 🧪 Running Locally
+
+```bash
+docker-compose up --build
 
 ## Requirements
 
