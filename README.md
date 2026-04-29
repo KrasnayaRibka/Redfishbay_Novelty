@@ -176,6 +176,14 @@ See **`.env.example`** for the full list and comments.
 
 See **`requirements.txt`**: Django, psycopg2, Gunicorn, Celery (project dependency), Google API client, Pillow, EbookLib, etc.
 
+## Notes
+
+This is a real production system, not a demo or tutorial project.
+
 ## Author
+
+Senior full-stack engineer with 15+ years of experience designing and operating production systems.
+
+Focused on building complete, maintainable systems end-to-end.
 
 Vadim Kalinin — [vadimakalin@gmail.com](mailto:vadimakalin@gmail.com)
